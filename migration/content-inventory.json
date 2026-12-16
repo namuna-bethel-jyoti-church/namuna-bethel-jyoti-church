@@ -1,0 +1,58 @@
+{
+  "church": "NAMUNA BETHEL JYOTI CHURCH",
+  "source_repository": "https://github.com/namuna-bethel-jyoti-church/namuna-bethel-jyoti-church",
+  "source_branch": "main",
+  "staging_branch": "wordpress-migration-prep",
+  "website_language": [
+    "English",
+    "Nepali"
+  ],
+  "song_inventory": {
+    "total": 228,
+    "categories": {
+      "Praise Songs": 27,
+      "Worship Songs": 28,
+      "Hymns": 144,
+      "Chorus": 29
+    }
+  },
+  "existing_features": [
+    "language toggle",
+    "song search",
+    "favorites/playlist",
+    "Romanized Nepali display",
+    "auto-scroll",
+    "chord transposition"
+  ],
+  "existing_sections": [
+    "Home",
+    "Livestream",
+    "Sermons",
+    "Praise Songs",
+    "Worship Songs",
+    "Hymns",
+    "Chorus",
+    "Events",
+    "Prayer Requests",
+    "Announcements",
+    "Pastor & Leadership",
+    "Online Giving",
+    "Bible Reading",
+    "Contact"
+  ],
+  "configuration_placeholders": [
+    "YouTube channel URL",
+    "sermon playlist URL",
+    "prayer form URL",
+    "giving URL",
+    "events calendar embed URL"
+  ],
+  "domain": {
+    "preferred": "namunabetheljyotichurch.org",
+    "purchased": false,
+    "availability": "not yet verified"
+  },
+  "budget_usd_per_year": 100,
+  "status": "Preparation only; no production migration or DNS changes",
+  "content_rights_review_required": true
+}
