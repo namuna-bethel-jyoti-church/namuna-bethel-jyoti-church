@@ -1,0 +1,2194 @@
+{
+  "church": "NAMUNA BETHEL JYOTI CHURCH",
+  "schema_version": "4.0",
+  "description": "Updated working library with direct page-by-page PDF text extraction and conservatively segmented DOCX Praise/Worship entries.",
+  "categories": [
+    "Hymns",
+    "Chorus",
+    "Praise Songs",
+    "Worship Songs",
+    "Hindi Worship Songs",
+    "English Worship Songs"
+  ],
+  "source_coverage": {
+    "pdf": "112 physical pages represented: Chorus pages 3–27 and Hymns pages 29–115. Extracted text needs Nepali proofreading.",
+    "docx": "Praise and Worship entries matched to the source title index; Hindi and English collections retained intact pending segmentation."
+  },
+  "records": [
+    {
+      "id": "pdf-chorus-page-003",
+      "title": "हल्ले लुयाह स्तु त - म हमा सवर्नुदा ये शू प्रभुलाई दन्छौँ ( २ )",
+      "category": "Chorus",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 3,
+      "source_song_number": "1",
+      "metadata_lines": [
+        "स्केल Em, ताल C"
+      ],
+      "lyrics_raw": "1                          १\n                                             स्केल Em, ताल C\n\nहल्ले लुयाह स्तु त - म हमा सवर्नुदा ये शू प्रभुलाई दन्छौँ ( २ )\nहा... हल्ले लुयाह (३) हा ... (हल्ले लुयाह ) ३\n\n१. क्रूसको ब लदानमा रगत बहाउनुभयो (२)\nपापलाई हटाई शु द्ध गराई हामीलाई बचाउनुभयो ( २ )\n\n२. उहाँको पु नरुत्थानमा अनन्त वजय लई आउनुभो ( २ )\nआज तमी - हामीलाई यही वजय दनलाई ये शूजी आउनु भयो (२)",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-chorus-page-004",
+      "title": "िजउँ दो छन ,् ये शू िजउँ दो छन ,्",
+      "category": "Chorus",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 4,
+      "source_song_number": "2",
+      "metadata_lines": [
+        "स्केल G,",
+        "ताल¢"
+      ],
+      "lyrics_raw": "2                  २\n                              स्केल G,\nताल¢\n\n       िजउँ दो छन ,् ये शू िजउँ दो छन ,्\n        मे रो मनमा ये शू िजउँ दो छन ्\n         सं कटमा मे रो सहारा हु न ,्\n            ये शू सधैँ िजउँ दो छन ्",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-chorus-page-005",
+      "title": "लनोस ् तन, अपर्नुन्छौँ लनोस ् मन,",
+      "category": "Chorus",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 5,
+      "source_song_number": "20",
+      "metadata_lines": [
+        "स्केल D, ताल C"
+      ],
+      "lyrics_raw": "20                       २०\n                                      स्केल D, ताल C\n\nलनोस ् तन, अपर्नुन्छौँ लनोस ् मन,\nचढाउँ छौँ लनोस ् धन, पता (तपाईंकै हौं) २\nतपाईंकै शु रु दे ख छाने का , तपाईंकै खीष्टको रगतले\nकने का\nतपाईंकै आत्माको छाप लागे का , (तपाईंकै हौं) २\nलनोस ् तन, अपर्नुन्छौँ लनोस ् मन,\nचढउँ छौँ लनोस ् धन, पता (तपाईंकै हौं) २",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-chorus-page-006",
+      "title": "धन्यवाद ये शू (२) धन्यवाद ये शू मे रो मनदे ख २",
+      "category": "Chorus",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 6,
+      "source_song_number": "24",
+      "metadata_lines": [
+        "(Thank You Jesus ) स्केल F(D), ताल C"
+      ],
+      "lyrics_raw": "24                                 २४\n\n (Thank You Jesus )                       स्केल F(D), ताल C\n\nधन्यवाद ये शू (२) धन्यवाद ये शू मे रो मनदे ख २\nस्तु त होस ् प्रभु (२) स्तु त होस ् प्रभु मे रो मनदे ख २\nहल्ले लूयाह ये शू (२) हल्ले लुयाह ये शू मे रो मनदे ख २\nप्रशं सा होस ् प्रभु (२) प्रशं सा होस ् प्रभु मे रो मनदे ख २\nजयजयकार होस ् प्रभु (२) जयजयकार होस ् प्रभु मे रो\nमनदे ख २",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-chorus-page-007",
+      "title": "आजको दन, आजको दन उनले सजर्के का उनले",
+      "category": "Chorus",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 7,
+      "source_song_number": "27",
+      "metadata_lines": [
+        "(This Is The Day) स्केल F (D), ताल C"
+      ],
+      "lyrics_raw": "27                    २७\n (This Is The Day)         स्केल F (D), ताल C\n\nआजको दन, आजको दन उनले सजर्के का उनले\n सजर्के का\nरमाउँ दै जाऊँ , खु शी मनाऊँ (र आनन्द गरौं) २\nआजको दन उनले सजर्के का , रमाउँ दै जाऊँ , र खु शी\nमनाऊँ\nआजको दन (२) उनले सजर्के का ।",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-chorus-page-008",
+      "title": ". ईश्वरको राज प हले खोजी गर, उहाँको धा मर्नुकतामा",
+      "category": "Chorus",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 8,
+      "source_song_number": "28",
+      "metadata_lines": [
+        "(Seek Ye First The Kingdom of God) स्केल C, ताल C"
+      ],
+      "lyrics_raw": "28   २८\n  (Seek Ye First The Kingdom of God)               स्केल C, ताल C\n\n१. ईश्वरको राज प हले खोजी गर, उहाँको धा मर्नुकतामा\nसबै थोक तमीलाई थ पने छ , हल्ले लू - हल्ले लुयाह ।\nहल्ले लुयाह (३) हल्ले लू हल्ले लुयाह ।\n\n२. रोटीले मात्र मा नस बाँच्दै न , तर हरे क वचनले\nजो परमे श्वरको मु खबाट नस्कन्छ , हल्ले लू - हल्ले लुयाह ।\nहल्ले लुयाह (३) हल्ले लू हल्ले लुयाह ।\n\n३. माग त तमीलाई दइने छ , खोज त भे ट्टाउने छौ ,\nघचघचाऊ ढोका उघा रने छ , हल्ले लू हल्ले लुयाह ।\nहल्ले लुयाह (३) हल्ले लू हल्ले लुयाह ।",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-chorus-page-009",
+      "title": "खुशी खु शी मनाऔं , खुशी-खु शी मनाऔं (२)",
+      "category": "Chorus",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 9,
+      "source_song_number": "29",
+      "metadata_lines": [
+        "स्केल F(D), ताल C"
+      ],
+      "lyrics_raw": "29 २९\n                                    स्केल F(D), ताल C\n खुशी खु शी मनाऔं , खुशी-खु शी मनाऔं (२)\n     भन-भन, प्रभु ये शू ख्रीष्टको जय ( २ )\n     मे रो ला ग आए, मे रोला ग िजए ( २ )\n        मे रो ला ग ये शूले दुःख उठाए (२)\nमे रो ला ग मा रएथे , मे रोला ग गा डएथे ( २ )\n     मे रो ला ग बौरीउठे , मे रा हु न ् ये शू (२)\n         म ये शूको हु ँ , हामी ये शूका हौँ ।\nखुशी-खु शी मनाऔं , खु शी खु शी मनाऔं ( २ )\n     भन- भन, प्रभ ये श ख्रीष्टको जय (२)",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-chorus-page-010",
+      "title": ". तपाईंको दया जीवनभन्दा श्रे ष्ठ (२)",
+      "category": "Chorus",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 10,
+      "source_song_number": "30",
+      "metadata_lines": [
+        "(Thy Loving Kindness) स्केल E, ताल"
+      ],
+      "lyrics_raw": "30 ३०\n(Thy Loving Kindness)                 स्केल E, ताल\nC\n\n१. तपाईंको दया जीवनभन्दा श्रे ष्ठ (२)\nकोः धन्यको भन्छु , स्तु त म गछुर्नु ,\nतपाईंको दया जीवनभन्दा श्रे ष्ठ\n२. हात उचाल्दछु तपाईंको नाउँ मा ( २ )\n३. से वा गछुर्नु प्रभु , सारा हृदयले ( २ )",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-chorus-page-011",
+      "title": ". ल जाऊँ है सयोनसम्म (३) ये शूको नगरमा",
+      "category": "Chorus",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 11,
+      "source_song_number": "31",
+      "metadata_lines": [
+        "(Let's Go Up To Zion) स्केल G, ताल C"
+      ],
+      "lyrics_raw": "31 ३१\n(Let's Go Up To Zion)             स्केल G, ताल C\n\n १. ल जाऊँ है सयोनसम्म (३) ये शूको नगरमा\n   कोः जय हल्ले लुयाह (३) आनन्द मनाऊँ ।\n   २. सयोनको राजा ये शू (३) राज गदर्दै जाऊँ\n    ३. प्रे मी छन ् सयोनमा (३) प्रे म गदर्दै जाऊँ\n  ४. नाच्दै जाऊ सयोनमा (३) प्रे मी ये शकहाँ",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-chorus-page-012",
+      "title": "हे सबै जा तका मा नस हो,",
+      "category": "Chorus",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 12,
+      "source_song_number": "34",
+      "metadata_lines": [
+        "स्केल D, ताल 2/4"
+      ],
+      "lyrics_raw": "34    ३४\n                                स्केल D, ताल 2/4\n             हे सबै जा तका मा नस हो,\n             हल्ले लुयाह हे , सबै जन हो,\n                 उहाँको तारीफ गर\n      कनभने हामीप्र त उहाँको करुणा अपार छ\n   र यहवे को सत्यता सधैँको निम्त रहन्छ (२)\nहल्ले लुयाह , हल्ले लुयाह , हल्ले लुयाह , हल्ले लुयाह ।\n   र यहवे को सत्यता सधैँको निम्त रहन्छ (२)",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-chorus-page-013",
+      "title": "धन्यवादी भई उहाँको ढोका भत्र पस्ने छु , आँ गन भत्र",
+      "category": "Chorus",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 13,
+      "source_song_number": "41",
+      "metadata_lines": [
+        "(I will enter His gate) स्केल D, ताल C"
+      ],
+      "lyrics_raw": "41        ४१\n(I will enter His gate)            स्केल D, ताल C\n\nधन्यवादी भई उहाँको ढोका भत्र पस्ने छु , आँ गन भत्र\nप्रशं सासाथ ,\nभन्ने छु यो त्यही दन जो प्रभु ले बनाउनु भो ,\nखुशी छु , उहाँले (खु शी पानुर्नुभो ) २, (खु शी छु उहाँले खु शी पानुर्नुभो )\n२",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-chorus-page-014",
+      "title": ". होसन्ना , होसन्ना , होसन्ना ये शू राजालाई (२)",
+      "category": "Chorus",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 14,
+      "source_song_number": "61",
+      "metadata_lines": [
+        "स्केल G, ताल C"
+      ],
+      "lyrics_raw": "61     ६१\n                                                         स्केल G, ताल C\n\n१. होसन्ना , होसन्ना , होसन्ना ये शू राजालाई (२)\nउहाँको नाउँ उचालौँ र प्रशं सा चढाऔं\nहाम्रो प्रभु लाई स्तु त होस ,् होसन्ना ये शू राजालाई\n\n२.म हमा ,म हमा , म हमा ये शू राजालाई (२)\nउहाँको नाउँ उचालौं र प्रशं सा चढाऔं।\nहाम्रो प्रभु लाई स्तु त होस ,् म हमा ये शू राजालाई ।\n\n३. प्रशं सा , प्रशं सा , प्रशं सा ये शू राजालाई ( २ )\nउहाँको नाउँ उचालौं र प्रशं सा चढाऔं\nहाम्रो प्रभु लाई स्तु त होस ,् प्रशंसा ये शू राजालाई ।",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-chorus-page-015",
+      "title": ". योग्य , तपाईं योग्य , सबका राजा , सबका प्रभु , तपाईं",
+      "category": "Chorus",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 15,
+      "source_song_number": "64",
+      "metadata_lines": [
+        "(Worthy you are worthy ) स्केल C, ताल C"
+      ],
+      "lyrics_raw": "64 ६४\n(Worthy you are worthy ) स्केल C, ताल C\n\n१. योग्य , तपाईं योग्य , सबका राजा , सबका प्रभु , तपाईं\nयोग्य , योग्य , तपाईं योग्य , सबका राजा , सबका प्रभु , गछुर्नु\nप्रणाम ् ।\n२. प वत्र , तपाईं प वत्र , सबका राजा , सबका प्रभु , तपाईं\nप वत्र , प वत्र , तपाईं प वत्र , सबका राजा , सबका प्रभु , गछुर्नु\nप्रणाम ् ।\n३. ये शू , तपाईं ये शू , सबका राजा , सबका प्रभु , तपाईं ये शू ,\nये शू , तपाईं ये शू , सबका राजा , सबका प्रभु , गछुर्नु प्रणाम ् ।",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-chorus-page-016",
+      "title": "Chorus — PDF page 16",
+      "category": "Chorus",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 16,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-chorus-page-017",
+      "title": "( गाऊँ हल्ले लुयाह प्रभुलाई ) २, (गाऊँ हल्ले लुयाह ) २, गाऊँ हल्ले लुयाह",
+      "category": "Chorus",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 17,
+      "source_song_number": "90",
+      "metadata_lines": [
+        "(Sing Hallelujah) स्केल Cm (Bm), ताल C"
+      ],
+      "lyrics_raw": "90 ९०\n\n        (Sing Hallelujah)                 स्केल Cm (Bm), ताल C\n\n१ ( गाऊँ हल्ले लुयाह प्रभुलाई ) २, (गाऊँ हल्ले लुयाह ) २, गाऊँ हल्ले लुयाह\nप्रभु लाई\n\n२. (ये शू सं सारको ज्यो त हु न )् २, (ये शू सं सारको ) २, ये शू सं सारको ज्यो त\nहु न ्\n\n३. (राज गनर्नु फे र आउने छन ् ) २, ( राज गनर्नु फे र) २, राज गनर्नु फे र\nआउने छन ्",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-chorus-page-018",
+      "title": "कोः परमे श्वरको चोखो वे दीमा , चढाउँ छु यो मे रो जीवन ( २ )",
+      "category": "Chorus",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 18,
+      "source_song_number": "111",
+      "metadata_lines": [
+        "स्केल D, ताल 24"
+      ],
+      "lyrics_raw": "111 १११\n                                             स्केल D, ताल 24\n\nकोः परमे श्वरको चोखो वे दीमा , चढाउँ छु यो मे रो जीवन ( २ )\nमे रो सारा हृदयले (२) तपाईंलाई म हमा होस ् (२)\n\n१. मे रो परमे श्वर , मे रो सहारा , तपाईंको वचन मे रो ज्यो त (२)\nअन्धकारमा प न ज्यो त दने (२) तपाईंलाई म हमा होस ् ( २ )\n\n२. उचाल्छु मे रा यी दुइ हात धन्यवादको भे टी दनलाई (२)\nमे रो सारा हृदयले (२) तपाईंलाई जयजयकार होस ् (२)",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-chorus-page-019",
+      "title": "न ता बलले न शि तले , प्रभु भन्छन ्, मे रो आत्माले (२)",
+      "category": "Chorus",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 19,
+      "source_song_number": "126",
+      "metadata_lines": [
+        "(Not By Might) स्केल E, ताल 244"
+      ],
+      "lyrics_raw": "126 १२६\n(Not By Might)                 स्केल E, ताल 244\n\nन ता बलले न शि तले , प्रभु भन्छन ्, मे रो आत्माले (२)\nयो पहाड ह टजाने छ (३), प्रभु भन्छन ् मे रो आत्माले ।\nयो आँ धी था मने छ (३), प्रभु भन्छन ् मे रो आत्माले ।\nयो जु वा भाँ चने छ (३), प्रभु भन्छन ् मे रो आत्माले ।",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-chorus-page-020",
+      "title": "सू यर्दोदयदे ख सू यार्नुस्तसम्म प्रभु को प्रशं सा हु नुपछर्नु ( २ )",
+      "category": "Chorus",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 20,
+      "source_song_number": "131",
+      "metadata_lines": [
+        "(From The Rising of the Sun) स्केल E, ताल 4"
+      ],
+      "lyrics_raw": "131     १३१\n  (From The Rising of the Sun)                स्केल E, ताल 4\n\nसू यर्दोदयदे ख सू यार्नुस्तसम्म प्रभु को प्रशं सा हु नुपछर्नु ( २ )\nप्रशं सा गर उनका सबै से वकहरू हो\nउनको नाउँ को प्रशं सा , उनको नाउँ धन्यको होस ्\nअ हले दे ख सदासवर्नुदा ।",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-chorus-page-021",
+      "title": ".ये शू -ये शू , मे रो जीवनको स्वामी , ये शू -ये शू , मे रो जीवनको कल्ला",
+      "category": "Chorus",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 21,
+      "source_song_number": "134",
+      "metadata_lines": [
+        "स्केल G, ताल 2/4",
+        "ताली बजाउँ दै (२) ताली बजाउँ दै (२)"
+      ],
+      "lyrics_raw": "134         १३४\n        स्केल G,                                ताल 2/4\n\n१.ये शू -ये शू , मे रो जीवनको स्वामी , ये शू -ये शू , मे रो जीवनको कल्ला\n२\nधन्यवादको भे टी लई आउँ दछु , तपाईंको त्यो चोक भत्र २\nताली बजाउँ दै (२) ताली बजाउँ दै (२)\n\n२.ये शू -ये शू मे रो जीवनको राजा , ये शू -ये शू ख्रीष्ट मे रो मु ि तदाता २\nहल्ले लुयाह गाउँ दै म आउँ दछु , अनुग्रहको संहासनअ घ २\nप वत्र हात उचाल्दै (२) प वत्र हात उचाल्दै (२)",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-chorus-page-022",
+      "title": "कोः (प वत्र आत्मा आऊ) २",
+      "category": "Chorus",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 22,
+      "source_song_number": "166",
+      "metadata_lines": [
+        "स्केल G, ताल 3/4"
+      ],
+      "lyrics_raw": "166           १६६\n                                                       स्केल G, ताल 3/4\nकोः (प वत्र आत्मा आऊ) २\nमलाई लै जाऊ ये शूको चरणमा प वत्र आत्मा आऊ (२)\n\n१. (ये शू तम्रै ला ग ) ६ हात उचाल्दछु , घुँडा टे की, शर झुकाउँ दै ,\nहात उचाल्छु तम्रै ला ग (२) (ये शू तम्रै ला ग ) ६ शर भुकाउँ दछु ।\n\n२. (ये शू तम्रै ला ग ) ६ हात उचाल्दछु\n(ये शू नै बाटो हु न ,् ये शू नै सत्य हु न ,् ये शू नै जीवन हु न ,् ये शू नै दाता हु न )्\n२\n(ये शू तम्रै ला ग ) ६, शर झु काउँ दछु , (ये शू तम्रै ला ग ) ६ हात उचाल्दछु\n।",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-chorus-page-023",
+      "title": "प्रभु , तम्रो निम्त म गीत गाउँ छु",
+      "category": "Chorus",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 23,
+      "source_song_number": "188",
+      "metadata_lines": [
+        "स्केल E, ताल 4/4"
+      ],
+      "lyrics_raw": "188         १८८\n                                      स्केल E, ताल 4/4\nप्रभु , तम्रो निम्त म गीत गाउँ छु\nसारा उत्तम प्रयासले म गीत गाउँ छु\n  तमी छौ मे रो छे उ, तमी छौ मे रो साथ\nमे रो गीतले प्रभु तमीलाई उचाल्छु (२)\n(यी मे रा शब्द - शब्दमा , सारा उच्चारणहरूमा\nआवाज भएका सङ्गीतहरूमा ) २\nजीवन भएर तमी म भत्र छौ\nिजउने कारण बन्न सकाएको छौ\n  तमी छौ मे रा छे उ, तमी छौ मे रो साथ\nमे रो गीतले प्रभु , तमीलाई उचाल्छु",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-chorus-page-024",
+      "title": "[ नजीक - नजीक ये शूको (२)",
+      "category": "Chorus",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 24,
+      "source_song_number": "२३८",
+      "metadata_lines": [
+        "२३८ स्केल D, ताल /4"
+      ],
+      "lyrics_raw": "२३८                    स्केल D, ताल /4\n\n     [ नजीक - नजीक ये शूको (२)\n आएर मात्र होइन , छोएर मात्र होइन (२)\nमलाईं हृदयमा लु काऊ , मलाई हृदयमा अटाऊ ] ३\n       नजीक नजीक ये शूको (२)",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-chorus-page-025",
+      "title": "कोः ला ला (७) ह रयो खकर्नुमा मलाई चराउनुभो",
+      "category": "Chorus",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 25,
+      "source_song_number": "252",
+      "metadata_lines": [
+        "स्केल G, ताल 4/4"
+      ],
+      "lyrics_raw": "252          २५२\n                                          स्केल G, ताल 4/4\nकोः ला ला (७) ह रयो खकर्नुमा मलाई चराउनुभो\nमे रा आँखाको आँसु पु छ्नु भो (२)\nहे ये शू , तपाईं मे रो प हलो प्रे म (२)\nमलाई ये शू चा हन्छ (४)\n१. संसारको पानीले मे टंदैन मे रो तृष्णा (२)\nहे ये शू , तपाईं मे रो प हलो प्रे म (२)\nमलाई ये शू चा हन्छ (४)\n२. पराईलाई आफ्नो ठान्नु भो , प्रे म वहीनलाई प्रे म गनुर्नुभो (२)\nहे ये शू , तपाईं मे रो प हलो प्रे म ( २ )\nमलाई ये शू चा हन्छ (४)",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-chorus-page-026",
+      "title": "हरबार नाचौँ वश्वासी , दुष्टले दे ख्छ तोरीको फूल",
+      "category": "Chorus",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 26,
+      "source_song_number": "287",
+      "metadata_lines": [
+        "स्केल G"
+      ],
+      "lyrics_raw": "287       २८७\n                                              स्केल G\nहरबार नाचौँ वश्वासी , दुष्टले दे ख्छ तोरीको फूल\nजा गसके मण्डली आत्माको शि तमा\nदायाँ -बायाँ , उत्तर-द क्षण , अ घ-प छ\nपू वर्नु -पिश्चम ब ढरहे छ प्रभुको राज्य वश्वभरमा\nहात बाँधी होइन , कम्मर कसी बढौ, नाउँ ये शूको लएर\nप छ नहटौँ अ घ-अ घ बढौ , अ घ-अ घ बढौ\nकाला -से ता सबै ने पाली , धनी गरीब वीर गोखार्नुली\nमारे र होइन , मरे र िजतौं वश्वलाई ये शूमा\nआफू साँढे | होइन , नम्र सै नक बनौं, नाउँ ये शूको लएर प छ नहटौं\nअ घ-अ घ बढौ अ घ-अ घ बढौ । हरबर ...",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-chorus-page-027",
+      "title": "मलाई तपाईंको मुहार दे खाउनुहोस ् (२)",
+      "category": "Chorus",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 27,
+      "source_song_number": "293",
+      "metadata_lines": [
+        "स्केल G, ताल 4/4",
+        "तपाईंको सुन्दरतालाई हे नर्नु तपाईंको मु हारलाई सधैँ नयाल्न"
+      ],
+      "lyrics_raw": "293          २९३\n                            स्केल G, ताल 4/4\nमलाई तपाईंको मुहार दे खाउनुहोस ् (२)\nये शू , तपाईंको मुहार मलाई दे खाउनु होस ् , (२)\nतपाईंको सुन्दरतालाई हे नर्नु तपाईंको मु हारलाई सधैँ नयाल्न\n(२)\nये शू , तपाईंको मुहार ममा चम्काउनु होस ् (२)",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-029",
+      "title": "कोः प्रभु है जन्मे गाईको गोठमा प्रचार नाउँ",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 29,
+      "source_song_number": "25",
+      "metadata_lines": [
+        "स्केल C, ताल 6/8"
+      ],
+      "lyrics_raw": "25             २५\n                                                स्केल C, ताल 6/8\nकोः प्रभु है जन्मे गाईको गोठमा प्रचार नाउँ\nहामी पापीको उद्धार गनर्नुलाई ॥\n१ त्यो सानो डु ंडमा सु तेको प्रभु है , प्रभु है ( २ )\nवा र र पा र ज्यो तले ढाकेको (२), ईश्वरले मानव औतार लएको ( २ )\n\n२. हे नर्नुलाई जाऔं हामी सबै नै मले र , है मले र ( २ )\nहषर्नु मनाउँ दै जयजयकार गदर्दै (२), उनको जनमको प्रचार गदर्दै (२)\n\n३. जाऔं हामी सबै दण्डवत ् गनर्नुलाई , गनर्नुलाई (२)\nबालक प्रभुको दशर्नुन गरौं (२), आत्माको भे टी चढाउँ दै (२)",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-030",
+      "title": "कोः हे रन आकाशमा ताराको उज्यालो",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 30,
+      "source_song_number": "34",
+      "metadata_lines": [
+        "स्केल G, ताल 6/8"
+      ],
+      "lyrics_raw": "34         ३५\n                                        स्केल G, ताल 6/8\nकोः हे रन आकाशमा ताराको उज्यालो\nनवजात प्रभुको दशर्नुन गनर्नु नगर बयाँलो (२)\n१. ईश्वरको वचन पू रो गनर्नुलाई आए प्रभु जगमा २ )\nमानवको सबै दुःख बु झ्नलाई प म्रए डु डैमा (२)\nगोठालाहरू छ क परे जब (२) दे खे स्वगर्नुदतू लाई\nढाडस पाई रमाई गए खबर दनलाई (२)\n२. तारालाई आफ्नो लक्ष्य बनाई बढे ज्यो तषीगण (२)\nभे टी चढाए दशर्नुन पाई गराए आनिन्दत मन ( २ )\nपापी जनको तारणहार (२) मा नसको रूपमा\nख्याल नराखी डाँडाकाँडा बढौं सबै प्रभु मा (२)",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-031",
+      "title": "कोः अद्र्नुध नशामा लई सुसन्दे श , दीन बनी आयौं हामी तम्रो दुवारमा ।",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 31,
+      "source_song_number": "40",
+      "metadata_lines": [
+        "स्केल D, ताल 6/8"
+      ],
+      "lyrics_raw": "40           ४०\n                                              स्केल D, ताल 6/8\n\nकोः अद्र्नुध नशामा लई सुसन्दे श , दीन बनी आयौं हामी तम्रो दुवारमा ।\n\n१. दुदर्नुशा यो सब दे खी सं सारको (२) पापको भारले मानव मचे को (२)\nिजन्दगीको हाल सु धानर्नु भनी (२) ईश्वरपुत्र जगमा आए सङ्कोच नमानी।\n\n२. ईश्वर र मानव बीचको पदार्नु (२) पापी मानवको पापले गदार्नु (२)\nतोडी मानवलाई लान ईश्वरकहाँ (२) आउनु भयो महान ् ईश्वर दुष्ट सं सारमा\n।\n\n३.सहर यरूशले म , गावैं बे थले हेम (२) जन्मे गोठै मा बालक एक नरम (२)\n ख्रीष्ट जीवनधार ये शू तारणहार (२) वश्वास गरी आउने ज त हु न्छन ् मृत्युपार",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-032",
+      "title": "कोः क त रमाहटको दन आयो, यो जगतमा",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 32,
+      "source_song_number": "45",
+      "metadata_lines": [
+        "स्केल F (G), ताल 6/8"
+      ],
+      "lyrics_raw": "45                ४५\n                                        स्केल F (G), ताल 6/8\nकोः क त रमाहटको दन आयो, यो जगतमा\nहाँस्दै खेल्दै , गाना गाउँ दै प्रभु ये शूमा ।\n१. आऊ वृद्धजन , आऊ सब जवान\nस्वरमा स्वर मलाई गाऊ प्रभुको जय गान ( २ )\n२. हामी सब थयौं घोर अन्धकारमा\nआए प्रभु औतार लई उही बे थले हेममा (२)\n३. छोड अब भाइ दुष्ट शैतानलाई\nउठ जाग स्वागत गर नवजात प्रभु लाई (२)",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-033",
+      "title": "कोः अहो क त रमाइलो खुसीको दन आयो",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 33,
+      "source_song_number": "49",
+      "metadata_lines": [
+        "स्केल G, ताल C"
+      ],
+      "lyrics_raw": "49          ४९\n                                    स्केल G, ताल C\nकोः अहो क त रमाइलो खुसीको दन आयो\nमु ि तदाता प्रभुको बे थले हेममा जन्म भो\nछन ् जो मे रो हृदयमा खीष्ट राजा बसे को (२)\nजयजय बालक राजाको , जय, जय, जय होस ् सदा ।\n१. ईश्वरको प्रय पुत्र प्रभु ख्रीष्ट स्वगर्नुमा म ह मत ( २ )\nबालकको रूपमा प स्रए डु डमा , वश्वमा अवहे लत ( २ )\n२. सु नचाँदी छै न, धूप प न होइन , सम्पू णर्नु जीवन ले ऊ (२)\nगोठरूपी हृदय धोएर आजै प्रभु जी राज ग रदे ऊ (२)",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-034",
+      "title": "Hymns — PDF page 34",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 34,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-035",
+      "title": "Hymns — PDF page 35",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 35,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-036",
+      "title": "कोः भजौं मीठो नाम, प्रभु ये शू नाम,",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 36,
+      "source_song_number": "73",
+      "metadata_lines": [
+        "स्केल G, ताल €"
+      ],
+      "lyrics_raw": "73         ७३\n                                    स्केल G, ताल €\nकोः भजौं मीठो नाम, प्रभु ये शू नाम,\nप्यारो प्रभु ये शूलाई , गरौं आदर मान,... भजौं मीठो नाम ।\n१.सारा भूलोक भरका पापीहरूलाई , ये शूमात्र छन ् शु द्ध\nगनर्नुलाई उनको मीठो वाणी सु न मन लगाई चढाउँ दै हृदय\nभे टी उनलाई ।\n२.ये शू हाम्रो ला ग सं सारमा आए, हाम्रो आत्मालाई अ त प्रे म\nगरे क्रूसमा कोखाबाट रगत बगाए , धु नलाई हाम्रो पापी हृदय\n। ३.नरकभन्दा ठू लो दण्ड केही छै न जहाँ सधैँ आगो गन्धक\nनभ्दै न फकर्कों आज सबै चढाऔं खीष्टलाई मन, रमाउँ दै गरौं",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-037",
+      "title": "Hymns — PDF page 37",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 37,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-038",
+      "title": "Hymns — PDF page 38",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 38,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-039",
+      "title": "कोः स्तु त होस ् प्रभु ख्रीष्टको , आदर र प्रशं सा",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 39,
+      "source_song_number": "89",
+      "metadata_lines": [
+        "स्केल D, ताल"
+      ],
+      "lyrics_raw": "89                    ८९\n                                                                    स्केल D, ताल\nकोः स्तु त होस ् प्रभु ख्रीष्टको , आदर र प्रशं सा\nम हमा उनै को , होस ् सदा सवर्नुदा (२)\n\n१. फकर्केर हे छुर्नु बगत दनहरू , वतर्नुमान नयाल्छु\nआ शष ्को झरी जीवनै भरी (२) बषर्केको थाहा गछुर्नु\nऔधी रमाउँ दै पूणर्नु हृदयले , ख्रीष्टको बढाइ गछुर्नु (२)\n\n२. अत्यन्त प्रे मी, अग्घोर सामथर्थी , ख्रीष्ट मे रा छन ् साथी (२)\nमे रो अ वश्वास औ हारमा प न (२) ये शू छन ् वश्वासी\nयसकारण भन्छु , जय हल्ले लुयाह , धन्यवाद चढाउँ छु (२) |\n\n३. नराशमा आशा, दुःखमा शािन्त , असहायका सहारा (२) |\n राजाहरूका प न ख्रीष्ट राजा (२) मे रा मु ि तदाता जय प्रभु ये शू ,\nजय मु ि तदाता , जयजय हल्ले लुयाह (२)",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-040",
+      "title": "कोः चढाउँ छु प्रभु धन्यवाद आज, क्रूसको त्यो प्रे मको निम्त",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 40,
+      "source_song_number": "91",
+      "metadata_lines": [
+        "स्केल G, ताल ३/४"
+      ],
+      "lyrics_raw": "91           ९१\n                                                     स्केल G, ताल ३/४\nकोः चढाउँ छु प्रभु धन्यवाद आज, क्रूसको त्यो प्रे मको निम्त\nथुकाइ र कुटाइ सहनु भो ज त, ती सब थए मे रै निम्त ( २ )\n१ काँडे मुकुट प हरी शरमा , हात-पाउलाई जडी क्रूसमा (२)\nहु नुभो ब ल मे रो नै निम्त , नदर्दोष पाठोको रूपमा (२)\n२. पीडा तपाईंलाई शािन्त मलाई ,क्रूस तपाईंको मुकुट मे रो (२)\nमृत्यु तपाईंलाई , जीवन मलाई , प्रे म मलाई कन यस्तो ? (२)\n३. दे ख्छु म ह मत स्वगर्नु मे रो, तर होइन कमाइ मे रो (२)\nहषार्नुश्रु झादर्दै प्रशंसा गछुर्नु , यो ता हो दान तपाईंको (२)\n४.घृ णत पापलाई गछुर्नु घृणा, कारण यही हो लाने क्रूसमा (२)\nसजाउँ छु संहासन , प्रभु हृदयमा , रहनु होस ् प्रभु यसमा ( २ )",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-041",
+      "title": "Hymns — PDF page 41",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 41,
+      "source_song_number": "96",
+      "metadata_lines": [],
+      "lyrics_raw": "96",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-042",
+      "title": "कोः जय होस ् ये शू राजाको , मुि तदाताको उद्धारकतार्नुको",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 42,
+      "source_song_number": "97",
+      "metadata_lines": [
+        "स्केल D, ताल C"
+      ],
+      "lyrics_raw": "97          ९७\n                                   स्केल D, ताल C\nकोः जय होस ् ये शू राजाको , मुि तदाताको उद्धारकतार्नुको\n(२)\n१. उनले हामीलाई प्रे म गरी क्रूसको सबै दुःख भोग्नु भो\nहर पापको बन्धनलाई तोडी हामीलाई स्वतन्त्र गनुर्नुभो ।\n२. पु रानो जीवन सब भुली नयाँ जीवन ख्रीष्टमा िजउने छु\n पताको हर प्र तज्ञालाई सम्झी खीष्टको पाइलो म पछयाउने\nछु।",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-043",
+      "title": "कोः सत्य सुन्दर सद्ध मा नस हु नुहुन्छ , प्रभु ख्रीष्ट (२)",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 43,
+      "source_song_number": "९८",
+      "metadata_lines": [
+        "९८ 98 स्केल G, ताल C"
+      ],
+      "lyrics_raw": "९८                98              स्केल G, ताल C\n\n    कोः सत्य सुन्दर सद्ध मा नस हु नुहुन्छ , प्रभु ख्रीष्ट (२)\n    उहाँसँग साटें मै ले , अनन्त - अनन्तलाई चोखो प्रीत ।\n\n     १. सद्ध ईश्वर सद्ध मा नस , मे रो जीवन स्वामीलाई\n        अन्तरात्मादे ख श्रद्धा -भि त छ तपाईंलाई ।\n\n    २. तपाईं मे रो म तपाईंको , अनन्तलाई हाम्रो प्रीत ( २ )\n दुःख-सुखमा दलोज्यानले , रात- दन गाउँ छु ख्रीष्टको\nगीत ।",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-044",
+      "title": "कोः महान ् प्रभु अ त उच्चमा दूतगणले गछर्नु न ् म हमा",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 44,
+      "source_song_number": "99",
+      "metadata_lines": [
+        "स्केल F (E), ताल C"
+      ],
+      "lyrics_raw": "99            ९९\n                                 स्केल F (E), ताल C\nकोः महान ् प्रभु अ त उच्चमा दूतगणले गछर्नु न ् म हमा\nहे प्रभु , तपाईंको मण्डली आराधना गछर्छौं तपाईंलाई ।\n१. प्रे मको ठू लो रहस्यलाई , म हमा गौरवको त्यागलाई (२)\nसम्झन्छु क्रूसको दुःखलाई , अपर्नुन्छु सवार्नुङ्ग तपाईंलाई (२)\n२. आउनुभो प्रभु हाम्रो माझमा , धोइएको मन मिन्दरमा ( २ )\n भरपू र छु भ रइरहन्छु झन ् निजक हु न चाहन्छु ( २ )\n३. म हमा , आदर र धन्यवाद सवर्नुदा गदर्नु छु दण्डवत ् ( २ )\nतपाईंको गम्भीर प्रे मको सागरमा डु बें प्रभु म ( २ )",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-045",
+      "title": "कोः कलवरी डाँडाको महादुःख सहनुपयो प्रभुले",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 45,
+      "source_song_number": "111",
+      "metadata_lines": [
+        "स्केल G, ताल C"
+      ],
+      "lyrics_raw": "111               १११\n                                                   स्केल G, ताल C\nकोः कलवरी डाँडाको महादुःख सहनुपयो प्रभुले\nमजस्तो पापीलाई बचाउन क्रूसै मा प्राण दए ।\n१. क तको नन्दा , क तको थुक , क तको भनाइ सहे र ( २ )\nत्यो गह्रौं क्रूस बोकेर गाथा पुऱ्याए\n२. सपाहीहरू मले र ये शूलाई क्रूसमा चढाए (२)\nउनैका वस्त्र फुकाई चठ्ठा लगाए\n३.हातै मा काँटी , पावै मा काँटी , ठोके दुश्मनहरूले ( २ )\nकोखामा भाला हाने को सहे प्रभु ये शूले\n४. जब क्रूसमा चढाए , ये शूकी माता म रयम ( २ )\n रुँ दै -रुं दै आइपु गन ् ये शूको छे वैमा\n५. हे दाजु -भाइ, हे ददी ब हनी पश्चात्ताप गरौं हामीले (२)\n दने छन ् हामीलाई मुि त प्रभु ये शूले",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-046",
+      "title": ".ये शूले मलाई जीवन दनु भो ( ४ )",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 46,
+      "source_song_number": "114",
+      "metadata_lines": [
+        "स्केल C, ताल"
+      ],
+      "lyrics_raw": "114             १९४\n                                    स्केल C, ताल\n१.ये शूले मलाई जीवन दनु भो ( ४ )\nकोः यसैकारण गाउने छु , सबलाई सु नाउने छु\nएउटै राजा ये शू ख्रीष्ट नै हु न ् २\nहल्ले लुयाह , आमे न ,् हल्ले लुयाह (४)\n२. ये शूले मलाई मु ि त दनु भो ( ४ )\n३. ये शूले मलाई क्षमा दनु भो ( ४ )\n४. ये शूले मलाई आ शष ् दनु भो ' ४ )\n५. ये शूले मलाई शािन्त दनु भो (४)\n६. ये शूले मलाई आनन्द दनु भो ( ४ )\n७.ये शूले मलाई सब दनु भो ( ४)",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-047",
+      "title": "कोः प्रभु ये शू ख्रीष्टको शीतलको रगत मु टुमा सुरुरु (२)",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 47,
+      "source_song_number": "119",
+      "metadata_lines": [
+        "स्केल F (G), ताल C"
+      ],
+      "lyrics_raw": "119                 ११९\n                                               स्केल F (G), ताल C\nकोः प्रभु ये शू ख्रीष्टको शीतलको रगत मु टुमा सुरुरु (२)\nउहाँको माया न बसर्नु बै नी (मन रुन्छ धुरुरु) (२)\n१. म, तमी , हामी सबै को ला ग आफ्नो पुत्र दएको ( २\nत्यागे को प्राण सम्झना राखौँ , रगतले ले खेको ।\n२.रगतको धारा आलो छ बै नी गलाथा पहाडमा ( २ )\n तम्रो र मे रो निम्तमा गु थे काँडा त्यो शरमा।\n३. बोकेका थए दयनीय क्रूस, मनमा गु न न ( २ )\nहृदयमा अङ् कत प्रभुको दे न , तमीले सम्झ न\n४.नभु लौं बै नी कष्टको घु ट्को , ये शूले पएको (२)\nसबै ले उद्धार पाउनलाई उनले प्राण दान दएको\n५. प्रभुका गु ण नम्र र दीन मु टुमा गाँसौं न ( २ )\nज्यो तका सन्तान बने र फरौं बोकेर बासना",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-048",
+      "title": "Hymns — PDF page 48",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 48,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-049",
+      "title": "Hymns — PDF page 49",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 49,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-050",
+      "title": "कोः गाऊ ख्रीष्टीय झुण्ड, सबै मली , प्रभुको स्तु त ।",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 50,
+      "source_song_number": "162",
+      "metadata_lines": [
+        "स्केल D, ताल C",
+        "मु ि तदातालाई ,"
+      ],
+      "lyrics_raw": "162              १६२\n                                          स्केल D, ताल C\nकोः गाऊ ख्रीष्टीय झुण्ड, सबै मली , प्रभुको स्तु त ।\n१. हृदय वणाको तार बजाई (२) स्तु त - म हमा दे ऊ\nमु ि तदातालाई ,\nआफ्नो सृजनहारलाई ( जयजयकार गरौं, सोरमा सोर मलाई ) २\n२. ईष्यार्नु र द्वे षको जाल फाँडी (२) एकताको सु त्रमा सबै लाई\nबाँधी , प्रे मको सन्दे श बाँडी , (क ठनाइलाई पर सारी ) २\n३. अन्धकार यो जगको ज्यो त अ न (२) मठास दने नुन बनी\nहामी नुन बनी, (क्रूसलाई अल्ग्यायौं साक्षी बनी) २",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-051",
+      "title": ". जगत संसार केही प न छै न सुन दाजु -भाइ ( २ )",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 51,
+      "source_song_number": "218",
+      "metadata_lines": [
+        "स्केल G, ताल¢"
+      ],
+      "lyrics_raw": "218        २१८\n                                   स्केल G, ताल¢\n१. जगत संसार केही प न छै न सुन दाजु -भाइ ( २ )\n वश्वास गरौं हामी सबले , मुि त पाउनलाई (२)\nकोः ख्रीष्ट ये शू छन ् ख्रीष्ट ये शू छन ,्\nख्रीष्ट ये शू छन ् तयार मुि त दनलाई ।\n२. लोभै गछर्छौ, लालच गछर्छौं संसारको थोकलाई ( २ )\nयी सबै थोक केही प न होइन , साथमा जानलाई २\n३. आऊ सबै फक्री गरौं, मुि त पाउनलाई (२)\nये शूबाहे क अरू छै न, छै न केही उपाय ( २ )\n४. आऊ सबै दाजु -भाइ हो सुन मन लगाई (२)\nख्रीष्ट ये शू तारणहारको नम्तो छ सबलाई (२)",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-052",
+      "title": "कोः मत्र तमीलाई , यो खबर छ चाँडै नै प्रभु आउनु हुन्छ",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 52,
+      "source_song_number": "234",
+      "metadata_lines": [
+        "स्केल G, ताल C"
+      ],
+      "lyrics_raw": "234          २३५\n                                स्केल G, ताल C\nकोः मत्र तमीलाई , यो खबर छ चाँडै नै प्रभु आउनु हुन्छ\nसु समाचार सु नी राख आफ्नो आत्मालाई बचाऊ आज ।\n१. तमी भन्छौ समय छ मे रो (२) तर समय चैं ब तस यो\nप्रभु लाई ग्रहण ग रहाल नत्र अन्तमा रुनु पलार्नु (२)\n२. अ हले सु नी भरे नभु ल (२) सुसमाचार यो मनै मा गु न\n  तमी आफैंलाई जाँ चहाल आफ्नो आत्मालाई बचाऊ आज\n३. मत्र, प्रभुमा वश्वास गर (२) आज नै उनमा अ घ बढ\n  तम्रा पापलाई धोइ दनुहुन्छ , उनकै सन्तान बनाउनु हुन्छ\n(२)",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-053",
+      "title": "कोः लौ सुन साथी , सत्यको वाणी , यो तम्रै ला ग हो,",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 53,
+      "source_song_number": "237",
+      "metadata_lines": [
+        "स्केल ताल 3/4"
+      ],
+      "lyrics_raw": "237                 २३७\n                                                    स्केल ताल 3/4\nकोः लौ सुन साथी , सत्यको वाणी , यो तम्रै ला ग हो,\nगरीब - धनी सबै को ला ग , जीवनको पानी हो ।\nईश्वरको पु त्र आएथे धरती , कोहीले चने न\nपापीलाई मु ि त दान दन मरे , यो कुरा बुझ लौ\n१.माया र मोह बाँचुन्जे लसम्म , संसारमा दुई दनको ,\nधमर्नु र कमर्नु , सबै व्यथर्नु छन ,् यो तमी बुझ लौ,\n शरमा मुकुट काँडाको लाई, झु िण्डए क्रूसमा\nपापीलाई मु ि त दान दन मरे , यो कुरा बुझ लौ\n२.बाँच्नलाई मान्छे सधैँ नै खोज्छ , जीवनको सहारा\nपापको वशमा डु बे को मान्छे , एउटै छ कनारा ,\nबाटो र सत्य, जीवन छ है , ख्रीष्ट ये शू प्रभुमा\n वश्वास गरी, हे मे रा साथी , जीवन ले ऊ उनैमा ।",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-054",
+      "title": "Hymns — PDF page 54",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 54,
+      "source_song_number": "242",
+      "metadata_lines": [],
+      "lyrics_raw": "242",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-055",
+      "title": "कोः कनभने ईश्वरले सं सारलाई यस्तो प्रे म गनुर्नुभो",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 55,
+      "source_song_number": "244",
+      "metadata_lines": [
+        "स्केल C, ताल 2/4"
+      ],
+      "lyrics_raw": "244           २४४\n                                 स्केल C, ताल 2/4\nकोः कनभने ईश्वरले सं सारलाई यस्तो प्रे म गनुर्नुभो\nएउटै नभनी हामीलाई उनको आफ्नो पु त्र प न दइहाल्नु भो\nउनै मा थ वश्वास गनर्के कोही नष्ट हु न पाउँ दै न\nतर अनन्त जीवन पाई प्रभुको साथमा सदा बस्ने छन ् ( २ )\n१.स्वगर्नुको मु न अरू कुनै नाउँ मा उद्धार छै न भाइ ( २ )\nसत्य हो झु िण्डएको ईश्वर तम्रो ला ग ।\n२.यही सुसमाचार सुनाइदे ऊ सारा सं सारमा आज ( २ )\nमा नसको रूप लएर आउनु भो ये शू मु ि तदाता",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-056",
+      "title": "कोः रगतले , रगतले ये शूको रगतले , रगतले , रगतले ये शूको",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 56,
+      "source_song_number": "247",
+      "metadata_lines": [
+        "स्केल C, ताल €"
+      ],
+      "lyrics_raw": "247                    २४७\n                                          स्केल C, ताल €\nकोः रगतले , रगतले ये शूको रगतले , रगतले , रगतले ये शूको\nरगतले ,\n१.मे रो पापलाई क्षमा ग रदे ऊ , मे रो पापलाई क्षमा ग रदे ऊ\n२.मे रो पापको दागलाई मे टाइदे ऊ , मे रो पापको दागलाई मे टाइदे ऊ\n३.पू णर्नु शािन्त मनमा भ रदे ऊ , पू णर्नु शािन्त मनमा भ रदे ऊ\n४.शैतानमा थ वजयी हु नदे ऊ , शैतानमा थ वजयी हु नदे ऊ\n५. नत्य प्राथर्नुना गनर्के साहस दे ऊ , नत्य प्राथर्नुना गनर्के साहस दे ऊ\n६.स्वगर्थीय ज्यो तको राजमा पस्न दे ऊ , स्वगर्थीय ज्यो तको राजमा पस्न दे ऊ",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-057",
+      "title": "को. प्रभुजी अजर्थी मे रो सु नदे ऊ लौ है चढाएँ ,",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 57,
+      "source_song_number": "253",
+      "metadata_lines": [
+        "स्केल C, ताल C"
+      ],
+      "lyrics_raw": "253                    २५३\n                                                 स्केल C, ताल C\nको. प्रभुजी अजर्थी मे रो सु नदे ऊ लौ है चढाएँ ,\nप्रभु जी लौ है आज चढाएँ लौ है चढाएँ ,\nप्रभु जी मनको मै लो धोइदे ऊ लौ है चढाएँ ।\n१. सं सारै छ पापै ले भरे को (२) धनको लोभमा सबै परे को (२)\nलौन बन्ती आज मै ले चढाएँ ( २ )\n२. सं साररूपी समु द्र चौडा छ (२) जीवनरूपी नाव पु रानो छ (२)\nलौन मे रो नावलाई पार लगाइदे ऊ (२)\n३. राता से ता फूलै फुले का (२) मायाजालमा दु नयाँ भु लेका ( २ )\nलौन जगको मायाजाललाई फुकाइदे ऊ (२)\n४. डाँडापा र घामै डु बगो (२) चारै दशा घोर अन्धकार भो (२)\nलौन अन्धकारमा मलाई ज्यो त दे ऊ (२)",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-058",
+      "title": "कोः सिम्झदे ऊ , आज नै ईश्वरलाई , भु लदे ऊ आज नै",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 58,
+      "source_song_number": "270",
+      "metadata_lines": [
+        "स्केल D, ताल C"
+      ],
+      "lyrics_raw": "270                २७०\n                                          स्केल D, ताल C\nकोः सिम्झदे ऊ , आज नै ईश्वरलाई , भु लदे ऊ आज नै\nसं सारलाई भु लेर नजाऊ सं सारमा गन्धक र आगो जल्दै छ\n(२)\n१. पाप गदर्दै व्यथर्नुमा हामीले , सं सारमा भु लरहे छौं\nदु नयाँलाई भु लेर आज नै , सिम्झदे ऊ आज नै ईश्वरलाई ( २\n)\n२. सं सारको री त रवाजले दुईचार दन केवल राज गछर्नु न ्\nतपाईं र मे रो ईश्वरले अनन्त कालतक राज गछर्नु न ् २ )\n३. सं सा रक धे रै मागर्नुले डरलाग्दा सागरमा पु ऱ्याउँ छन ्",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-059",
+      "title": "कोः वन-पाखा गुञ्जाइदे ऊहै मुि तको एउटा गीतले",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 59,
+      "source_song_number": "291",
+      "metadata_lines": [
+        "स्केल Am, ताल C"
+      ],
+      "lyrics_raw": "291                       २९१\n                                               स्केल Am, ताल C\n   कोः वन-पाखा गुञ्जाइदे ऊहै मुि तको एउटा गीतले\n       सत्यको सन्दे श भ नदे ऊ गीतको भाकाले (२)\n          १. पापको श्राप मे ट्नलाई ये शूजी आउनु भो\n    मान्छे लाई नयाँ रूप दन रगत बगाउनुभयो ( २ )\n             स्वगर्नुको ढोका खोले छ उनै को कृपाले\n             माया गरे र पापीहरूलाई उनैले बचाए ,\nबताइदे ऊ सबै लाई , बुझाइदे ऊ सबैलाई सम्झाइदे ऊ सबै लाई\n           २.हारको जीवन छै न यहाँ अँधेरी जगत्मा\n       बे मोल छै न मान्छे सब धतर्थीको आँ गनमा ( २ )\n          खोज्ने हरूलाई जीवन छ कलवरी पाखामा\n     के नै पो थयो , मान्छे को मोल आफ्नै आँखामा ,\nबताइदे ऊ सबै लाई , बुझाइदे ऊ सबैलाई सम्झाइदे ऊ सबैलाई।",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-060",
+      "title": "कोः सम्पूणर्नु जीवन मे रो प्रभु तपाईंकै हो",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 60,
+      "source_song_number": "312",
+      "metadata_lines": [
+        "स्केल G, ताल 3/4"
+      ],
+      "lyrics_raw": "312                  ३१२\n                                          स्केल G, ताल 3/4\nकोः सम्पूणर्नु जीवन मे रो प्रभु तपाईंकै हो\nराज गनुर्नुहोस ् सदा तपाईंको पू णर्नु होस ् इच्छा (२)\n१. महान ् प्रभु तपाईंको प्रे म अ त ग हरो\nसागरभन्दा चौडा छ यो, आसमानभन्दा उच्चा छ यो\n नकम्मालाई चुनेर जीवन दान दनु भयो ,\nइच्छा , आशा, उद्दे श्य प्रभु तपाईं नै हो मे रो (२)\n२. दूतगणले गथर्के तपाईंको स्वगर्नुमा म हमा ,\nमा नसले गरे उनको नरादर र नन्दा\nस्वगर्नुमा बस्ने ये शू , पताको दा हने हात,\nमा नसले राखे श्रा पत क्रूसमा दुई चोरको साथ (२)",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-061",
+      "title": "कोः क त माया गछर्नु न ् मलाई मे रा प्यारा प्रभु ले",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 61,
+      "source_song_number": "317",
+      "metadata_lines": [
+        "स्केल Em, ताल 3/4"
+      ],
+      "lyrics_raw": "317                 ३१७\n                                   स्केल Em, ताल 3/4\nकोः क त माया गछर्नु न ् मलाई मे रा प्यारा प्रभु ले\nमे रै मायाको तृष्णामा सधैँ नै तड् प दन्छ ।\n१. मलाई अनन्त जीवन दन आफ्नो प्राणसम्म दए\nमै ले भोग्नुपनर्के दुःख उहाँले नै लइ दए\n२. मे रो जीवन सहारा बनी डोऱ्याउनु होस ् गोरे टोमा\nम त अन्धो छु , यहाँ तपाईं नै ज्यो त मे रो ।\n३. सं सार ट लगए ताप न मृत्यु नै आए पनी\nयो मलन अनन्त सम्म यो प्रीत अमर नै छ",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-062",
+      "title": "कोः हे ये शू तम्रो प्रे म , क त महान ् छ",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 62,
+      "source_song_number": "325",
+      "metadata_lines": [
+        "स्केल C, ताल C"
+      ],
+      "lyrics_raw": "325                                  ३२५\n                                                      स्केल C, ताल C\n कोः हे ये शू तम्रो प्रे म , क त महान ् छ\nआकाशको तारा , पवर्नुत , समुद्र , सबभन्दा महान ् छ ( २ )\n१. अगम्य आनन्दले हृदय भरपू र छ,\nप्रभु को कायर्नु नै धे रै महान ् छ हरे क साँझ ,\nहरे क बहान , (स्तु तको योग्य छ) २\n२. सङ्कटको समयमा जीवन नराश छ\nहे ईश्वर पु काछुर्नु दया मलाई दशार्नुऊ\nबोलाउनभन्दा प हला नै भन्छन ् ( म तम्रो साथ छु ) २\n३. अन्धकार घाँटीमा मलाई हँ ड्नु छ\nमृत्यु र जो खमको धे रै नै यात्रा छ\nगोठालो भई प्रभु डोउनु हुन्छ (अनन्त साथी भई) २\n४. घटी र कमीको मलाई केही डर छै न\nह रयो चउरमा मलाई नधर्नु क छ\nभोजन -जलले तृप्त म हु न्छु , ख्रीष्ट मे रो साथ छन )् २\n५. ईश्वरको भवनमा स्तु त सधैँ गछुर्नु\nसम्पू णर्नु हृदयले उनलाई सधैँ भज्छु\nस्तु तप्रशं साको योग्य ईश्वर (हल्ले लुयाह आमे न ) २",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-063",
+      "title": "कोः कृतज्ञ भई, शर झु काई जीवन चढाउन आएको छु ,",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 63,
+      "source_song_number": "326",
+      "metadata_lines": [
+        "स्केल D, ताल 2/4"
+      ],
+      "lyrics_raw": "326                            ३२६\n                                                      स्केल D, ताल 2/4\nकोः कृतज्ञ भई, शर झु काई जीवन चढाउन आएको छु ,\nअमूल्य भे ट अरू के छ र ? (जीवन मे रै अपर्के को छु ) (२)\n१. टाढो जाँदा प्रे मलाई भु ली घायल हु न्छ मन प्रभुको २ )\nहु न्छु निजक , निजक तम्रो नै सि तनँ म जान टाढो ( २ )\n२. मनलाई खच्ने वै भव जगतका , वलास बन्लान ् बाधक मे रा ( २ )\nखीष्टको अद्भू त प्रे मैको निम्त त्याग्छु यनलाई मनैबाट ( २ )\n३. प्रे म छ अगाध प्रभु तम्रो नै , बयान गनर्के शि त छै न ( २ )\nअनन्तकाल से वा नै गरुँ , यस प्रे मबाट उऋण म हु न्नँ ( २ )\n४. जगको निम्त िजउँ दनँ प्रभु न ता िजउँ छु आफ्नै निम्त ( २ )\nसि तनँ म अपर्नुण नगरी छोटो जीवन तम्रो नै निम्त ( २ )\n५. दुः खत छु म समयको निम्त बतेथ्यो जो रहँ दा पापमा (२)\nबाँकी जीवन कृतज्ञतामा अ पर्नुत होस ् प्रभु कै से वामा (२)",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-064",
+      "title": "Hymns — PDF page 64",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 64,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-065",
+      "title": "कोः म हु ँ एउटा रत्तो भाँडो , फुस्रो माटोले बने को ,",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 65,
+      "source_song_number": "359",
+      "metadata_lines": [
+        "स्केल C, ताल 2/4"
+      ],
+      "lyrics_raw": "359                   ३५९\n                                       स्केल C, ताल 2/4\nकोः म हु ँ एउटा रत्तो भाँडो , फुस्रो माटोले बने को ,\nकुटी- पटी , काटी -छाँटी , तपाईंको इच्छा अनु सारको\nभाँडो मलाई बनाउनुहोस ् (२)\n१. म छु मैलो कटकटे को , सवार्नुङ्ग मे रो धु नुहोस ् ,\nतपाईंको गु णले भरे र , बल्दो साक्षी बनाउनु होस ् २\n२. प वत्रात्मा पलपलमा मलाई नम्र तु ल्याउनु होस ्\nकदम-कदममा डोऱ्याउँ दै , प्राथर्नुनाको जीवन दनु होस ् (२)\n३. ये शू तपाईंको भाँडो हु ँ , अ त थ कत र कमजोर छु ,\nतपाईंको सामथर्थी हातले समातेर चलाउनु होस ् (२)",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-066",
+      "title": "कोः तोड-फोड गरी जोड्नहोस ् फे र ख्रीष्ट स्वयं िजउनु होस ्",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 66,
+      "source_song_number": "360",
+      "metadata_lines": [
+        "स्केल G, ताल 2/4"
+      ],
+      "lyrics_raw": "360                ३६०\n                                      स्केल G, ताल 2/4\nकोः तोड-फोड गरी जोड्नहोस ् फे र ख्रीष्ट स्वयं िजउनु होस ्\nसृिष्ट अ घको इच्छा तपाईंको , हे प्रभु , पूणर्नु होस ्\n१. स्वाथर्नुमय जीवन िजएर क त तपाईंलाई रुवाएँ ( २ )\nतपाईंको आज्ञा तोडेर मैले धे र काँडा उमारें\nती काँडाबाट एक मुकुट बनाई प्रभुलाई प हऱ्याएँ\nपाप गदर्दै यहाँ बाँचेर कैयौं बार क्रूसमा चढाएँ\n२. िजउन चाहन्नँ हारे को जीवन ख्रीष्टर हत भएर ( २ )\nिजउन चाहन्छु जयवन्त जीवन खीष्ट भत्र भएर\nयसकारण प्रभु हारपूणर्नु जीवन तपाईंलाई अपर्नुन्छु\nमे रो सट्टामा ये शू िजउनहोस ् यो वनय बसाउँ छु ।",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-067",
+      "title": "कोः यहवे मे रो गोठालो ,मलाई मलाई केही घ ट हु ँ दैन",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 67,
+      "source_song_number": "375",
+      "metadata_lines": [
+        "स्केल G, ताल C"
+      ],
+      "lyrics_raw": "375                           ३७५\n                                              स्केल G, ताल C\nकोः यहवे मे रो गोठालो ,मलाई मलाई केही घ ट हु ँ दैन\nउनले ह रयो खकर्नुमा मलाई मलाई चराउने छन ्\n१. सु ख चैनको पानी नर सदै व डोऱ्याउने छन ्\nमे रो यो तु च्छ प्राणलाई नयाँ तु ल्याउने छन ्\n२. आफ्नै नाउँ को कारण जहीं गए ताप न\nधमर्नुको सुमागर्नुमा मलाई अगु वाइ गनर्के छन ्\n३.अ◌ॅ मृत्यु को छायामा हँ ड्नु परे ताप न\nरक्षा गछर्नु न ् जहीं जाऔं तब कन डराऔं\n४. सबै शत्रुको सन्मु ख भोज तयार पानुर्नुहुन्छ\nतेलले अ भषेक गरे कचौरा पो खन्छ\n५. नश्चय भलाइ र कृपा जीवनभ र रहन्छ\nयहवे को स्वगर्नुधाममा सदै व बास गनर्के छु।",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-068",
+      "title": ". ये शूको प छ म हँ ड्न लागें दु नयाँलाई त्यागी क्रूस नै",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 68,
+      "source_song_number": "376",
+      "metadata_lines": [
+        "( I have decided) स्केल C, ताल C"
+      ],
+      "lyrics_raw": "376               ३७६\n\n ( I have decided)                     स्केल C, ताल C\n१. ये शूको प छ म हँ ड्न लागें दु नयाँलाई त्यागी क्रूस नै\nबोकी। कोः ये शूको प छ म हँ ड्न लागेँ (फकर्कं दनँ ) २\n२.आमाले मलाई , बु बाले मलाई , सबै ले मलाई त्यागे ताप न ।\n३.माटोको मे रो क्षणभङगु र शरीर माटै मा फे र न मले सम्म ।",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-069",
+      "title": "Hymns — PDF page 69",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 69,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-070",
+      "title": "Hymns — PDF page 70",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 70,
+      "source_song_number": "386",
+      "metadata_lines": [],
+      "lyrics_raw": "386",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-071",
+      "title": "कोः आज, भो ल , भरै भन्दै जीवन यहाँ अस्ताउँ छ",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 71,
+      "source_song_number": "387",
+      "metadata_lines": [
+        "स्केल G, ताल 3/4"
+      ],
+      "lyrics_raw": "387                      ३८७\n                                           स्केल G, ताल 3/4\nकोः आज, भो ल , भरै भन्दै जीवन यहाँ अस्ताउँ छ\nख्रीष्टलाई माया गनर्के मान्छे मृत्युपा र उदाउँ छ ।\n१. मे रो हृदयका मू तर्नुहरूलाई ख्रीष्ट हटाइबि सयोस ्\nख्रीष्ट मे रो राजा मा लक यहाँ राज ग रबि सयोस ्\n वगत दनहरू व्यथर्दै गुमाएँ , वतर्नुमान चढाउँ छु\nये शूको प्रे मको कहानी सबलाई गीतबाट सुनाउँ छु ।\n२. वश्वमा सधैँ म बस्ने होइन , बटु वा मात्र हु ँ\nयो बाटो फे र म हँ ड्ने छैन एक तीथर्नु यात्री हु ँ ,\n वजयी ख्रीष्टको शि तले सबै कतर्नुव्य सुल्झाउँ छु\nसम्पूणर्नु कायर्नु शेष भएप छ म स्वदे श फनर्के छु ।",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-072",
+      "title": "Hymns — PDF page 72",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 72,
+      "source_song_number": "401",
+      "metadata_lines": [],
+      "lyrics_raw": "401",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-073",
+      "title": "Hymns — PDF page 73",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 73,
+      "source_song_number": "418",
+      "metadata_lines": [],
+      "lyrics_raw": "418",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-074",
+      "title": "Hymns — PDF page 74",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 74,
+      "source_song_number": "419",
+      "metadata_lines": [],
+      "lyrics_raw": "419",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-075",
+      "title": "Hymns — PDF page 75",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 75,
+      "source_song_number": "427",
+      "metadata_lines": [],
+      "lyrics_raw": "427",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-076",
+      "title": "Hymns — PDF page 76",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 76,
+      "source_song_number": "445",
+      "metadata_lines": [],
+      "lyrics_raw": "445",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-077",
+      "title": "Hymns — PDF page 77",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 77,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-078",
+      "title": "Hymns — PDF page 78",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 78,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-079",
+      "title": "Hymns — PDF page 79",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 79,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-080",
+      "title": "कोः हाम्रो यो जीवन घाम - छायाँ मात्र हो,",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 80,
+      "source_song_number": "४७९",
+      "metadata_lines": [
+        "स्केल D, ताल €"
+      ],
+      "lyrics_raw": "४७९\n                                      स्केल D, ताल €\nकोः हाम्रो यो जीवन घाम - छायाँ मात्र हो,\nहाम्रो यो जीवन बगे को खोला हो\nफकर्केर आउँ दै न बतेको जीवन यो,\nरोएर फदर्दै न गएको यौवन यो ।\n१. मले रजुलेर सबैले जयजयकार मनाऔं\nहाँसेरगाएर सबै ले प्रभुको वचन सु नाऔं।\n२. आजलाई अ न भो ललाई स्वगर्नुको मागर्नु बनाऔं\nसम्झाउँ दै -बु झाउँ दै अरूलाई प्रभुको वचन सु नाऔं।",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-081",
+      "title": "Hymns — PDF page 81",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 81,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-082",
+      "title": "कोः संहासनमा वराजमान हु ने , परमे श्वरको प्रजा हामी",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 82,
+      "source_song_number": "५०१",
+      "metadata_lines": [
+        "स्केल E, ताल C"
+      ],
+      "lyrics_raw": "५०१\n                                स्केल E, ताल C\nकोः संहासनमा वराजमान हु ने , परमे श्वरको प्रजा हामी\nआऊ उनलाई पुजौं भि त साथ, क हल्यै छोड्ने छै नन ् हाम्रो हात\n(२)\n१. उहाँको रगतले धोइ पखाले को प वत्र जा त\nआदर, प्रशं सा , योग्य परमे श्वरको पु जाहारी हामी २\n(सनातनदे ख सनातनसम्म ) २ आऊ उनलाई पु जौं...\n२. झ र, घाम र छायाँको सामना गरौं आज हामी\nसबै नयाँ भएको स्वदे शमा जाने छौं हामी २\n(बादल पा रको उहाँको दे शमा ) २ आऊ उनलाई पु जौं...",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-083",
+      "title": "Hymns — PDF page 83",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 83,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-084",
+      "title": "कोः (मै ले नश्चय गरे को छु रमाउन यशुमा",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 84,
+      "source_song_number": "५०४",
+      "metadata_lines": [
+        "स्केल E, ताल 4/4"
+      ],
+      "lyrics_raw": "५०४\n                             स्केल E, ताल 4/4\nकोः (मै ले नश्चय गरे को छु रमाउन यशुमा\nमैले नश्चय गरे को छ वश्वास गनर्नु उनै मा ) २\n१. (चाहे दाखको बोटमा कुनै फल नफलोस ्\nचाहे मे रो जीवनमा कुनै सुधार नहोस ्) २\n२. (चाहे हाँस्न परोस ्, चाहे रुन परोस ् चाहे\nबाँच्न परोस ्, चाहे मनर्नु परोस ्) २",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-085",
+      "title": "Hymns — PDF page 85",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 85,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-086",
+      "title": "कोः शखरहरू हउँ ले ढाकेझैँ , यो भू मलाई वचनले ढा नै पछर्नु",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 86,
+      "source_song_number": "५०६",
+      "metadata_lines": [
+        "स्केल B, ताल",
+        "कनारहरू बालुवाले ढाकेझैँ (२) यो पुस्तालाई ये शू चनाउनै पछर्नु (२)"
+      ],
+      "lyrics_raw": "५०६\n                                                स्केल B, ताल\nकोः शखरहरू हउँ ले ढाकेझैँ , यो भू मलाई वचनले ढा नै पछर्नु\n कनारहरू बालुवाले ढाकेझैँ (२) यो पुस्तालाई ये शू चनाउनै पछर्नु (२)\n१. नराश पहाडमा साइँ ला - माइलाहरू ,\nअशान्त छन ् तराईमा सानी -ठू लीहरू २\n(चौबाटोमा सबैजना बाटो खोिजरहे छन ् ,\nये शू नपाई मान्छे हरू मृत्यु प खर्नुरहे छन ् ) २\n२. रोएका छन ् सहरमा घर-घरानाहरू ,\nभु लेका छन ् पापैमा हाम्रा मा नसहरू (२)\nदोधारमा सबैजना अल्म लरहे का छन ्\nये शू नपाई मान्छे हरू मृत्यु प खर्नुरहे छन ् (२)",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-087",
+      "title": ". तारणहार प्रभु जिन्मए बे थले हेम गावैंमा",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 87,
+      "source_song_number": "५२७",
+      "metadata_lines": [
+        "स्केल G, ताल 2/4"
+      ],
+      "lyrics_raw": "५२७\n                                   स्केल G, ताल 2/4\n१. तारणहार प्रभु जिन्मए बे थले हेम गावैंमा\nईश्वरको पुत्र आउनुभो , पापीहरूको माझमा (२)\n२. एक चो ट नयालीहे र , कथा होइन इ तहास हो\nईश्वरको महान ् योजनामा हु नैपनर्के घटना हो (२)\n३. लौ है दाजु , ददी , ब हनी , बु झ यो कथा प्रे मको\nबालकको रूपमा ये शू नै , मुि तदाता स्वयम ् नै\nतारणहार ..., तम्रो मे रो माझमा , हामी सबै को माझमा।",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-088",
+      "title": "Hymns — PDF page 88",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 88,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-089",
+      "title": "Hymns — PDF page 89",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 89,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-090",
+      "title": "Hymns — PDF page 90",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 90,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-091",
+      "title": ".हामी उचालौं म ह मत थुमालाई , हामी उचालौं जी वत ये शूलाई",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 91,
+      "source_song_number": "५४५",
+      "metadata_lines": [
+        "स्केल D, ताल 4/4"
+      ],
+      "lyrics_raw": "५४५\n                                                स्केल D, ताल 4/4\n१.हामी उचालौं म ह मत थुमालाई , हामी उचालौं जी वत ये शूलाई\n(२)\nगाउँ दै -बजाउँ दै , प्रशं सा गदर्दै , चढाऔं धन्यवाद प्रे मी प्रभु लाई (२)\n\n२.हाम्रो प्राथर्नुनामा हामी उचालौं , हाम्रो वचनमा हामी उचालौं (२)\nगाउँ दै -बजाउँ दै , स्तु त गदर्दै , चढाऔं धन्यवाद प्रे मी प्रभु लाई ( २ )\n\n३.प्रशं सासाथ हामी उचालौं , स्तु त गदर्दै हामी उचालौं (२)\nगाउँ दै -बजाउँ दै , जयजयकार गदर्दै , चढाऔं धन्यवाद प्रे मी प्रभुलाई (२)",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-092",
+      "title": "Hymns — PDF page 92",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 92,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-093",
+      "title": "Hymns — PDF page 93",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 93,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-094",
+      "title": "Hymns — PDF page 94",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 94,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-095",
+      "title": "Hymns — PDF page 95",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 95,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-096",
+      "title": "Hymns — PDF page 96",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 96,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-097",
+      "title": "कोः सम्झ है बु झ है एकपल्ट सोच है (२)",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 97,
+      "source_song_number": "६०७",
+      "metadata_lines": [
+        "स्केल G, ताल C"
+      ],
+      "lyrics_raw": "६०७\n                                 स्केल G, ताल C\nकोः सम्झ है बु झ है एकपल्ट सोच है (२)\n१. हाम्रो जीवन के छ र ? माटोको शरीर माटोमा हो\nएक दन त माटोमा मल्नु छ ( २ )\n२. प वत्र बाइबलले भन्दछ प्रभु लाई भु ल्ने नाश हु नेछ\nउम्कने ठाउँ कहाँ छ र ? (२)\n३. अनन्तसम्म नरककुण्डमा दिन्करहे को आगोमा\nबचाउने को होला त्यो दनमा (२)\n४. ये शूको रगतमा शि त छ नरकदे ख बचाउनलाई\nपछुताउने पापीलाई मौका छ ( २ )",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-098",
+      "title": "Hymns — PDF page 98",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 98,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-099",
+      "title": "Hymns — PDF page 99",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 99,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-100",
+      "title": "Hymns — PDF page 100",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 100,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-101",
+      "title": "Hymns — PDF page 101",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 101,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-102",
+      "title": "Hymns — PDF page 102",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 102,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-103",
+      "title": "Hymns — PDF page 103",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 103,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-104",
+      "title": "Hymns — PDF page 104",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 104,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-105",
+      "title": "Hymns — PDF page 105",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 105,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-106",
+      "title": "Hymns — PDF page 106",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 106,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-107",
+      "title": "Hymns — PDF page 107",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 107,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-108",
+      "title": "Hymns — PDF page 108",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 108,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-109",
+      "title": "को. ह रयो खकर्नुमा मलाई चराउनु होस ् SONG",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 109,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "को. ह रयो खकर्नुमा मलाई चराउनु होस ्      SONG\n   मे रो आँखाको आँ सु पुस्नु होस ्\n   हे ये शू तपाईं मे रो प हलो प्रे म (२)\n   मलाई ये शू चा हन्छ हामीलाई ये शू चा हन्छ\n   सबै लाई ये शू चा हन्छ (ला ला ला ला ला ला) (२)\n१. सं सारको पानीले मे टदै न मे रो तृष्णा\n   हे ये शू तपाईं मे रो प हलो प्रे म\n२. पराइलाई आफ्नो ठान्नु भो प्रे म हीनलाई प्रे म गनुर्नु भो\n   हे ये शू तपाईं मे रो प हलो प्रे म",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-110",
+      "title": "Hymns — PDF page 110",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 110,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-111",
+      "title": "Hymns — PDF page 111",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 111,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-112",
+      "title": "Hymns — PDF page 112",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 112,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-113",
+      "title": "Hymns — PDF page 113",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 113,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-114",
+      "title": "Hymns — PDF page 114",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 114,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "pdf-hymns-page-115",
+      "title": "रमाईलो साँझ आजको",
+      "category": "Hymns",
+      "language": "Nepali",
+      "source": "Nepali Christian Vajan and Chorus.pdf",
+      "source_pdf_page": 115,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "रमाईलो साँझ आजको\n   (नाचने ले नाचीदे उ गाउने ले गाईदे उ )२\n (आउदै न फेरी फकर्केर हो आउदै न फेरी फकर्केर)२\n           रमाईलो दन आजको\n\n (हाम्रो िजवन छोटो छ है लामो िजवन ये शूमा\nयदी त मले सु म्पे उ भने उध्दार पाउछौ उनै मा )२\n       (नाचने ले नाचीदे उ गाउने ले गाईदे उ )\n (आउदै न फेरी फकर्केर हो आउदै न फेरी फकर्केर)२\n              रमाईलो दन आजको\n\n  (कती आए बसन्तहरु लालीगु रास फुले र\n  कती आए िजवनहरु अन्धकारमा गु ज्रेर )२\n    (नाचने ले नाचीदे उ गाउने ले गाईदे उ )\n (आउदै न फेरी फकर्केर हो आउदै न फेरी फकर्केर)२\n           रमाईलो दन आजको",
+      "review_status": "Needs Nepali proofreading",
+      "notes": "Extracted from this original PDF page. Text extraction has spacing/character errors. Verify the title, lyrics, song number, scale and ताल against the scan, and check song continuation across pages."
+    },
+    {
+      "id": "docx-praise-songs-001",
+      "title": "हरियो खर्कमा",
+      "category": "Praise Songs",
+      "language": "Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 800,
+      "source_paragraph_end": 811,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "हरियो खर्कमा  (Hariyo kharka ma)\nहरियो खर्कमा मलाई चराउनु भो\nमेरो आँखाको आँसु पुछ्नु भो\nहे येशु तपाई मेरो पहिलो प्रेम (२)\nसंसारको पानीले मेटिदैन मेरो तिर्सना (२)\nहे येशु तपाई मेरो पहिलो प्रेम (२)\nमलाई येशु चाहिन्छ (३)\nला...ला...ला...ला...ला...ला...\n(पराईलाई आफ्नो ठान्नु भो\nप्रेमहिनलाई प्रेम गर्नु भो ) २\nसंसारको पानीले मेटिदैन मेरो तिर्सना (२)\nहे येशु तपाई मेरो पहिलो प्रेम (२)",
+      "review_status": "Needs title / lyric proofreading",
+      "notes": "Segmented by matching the DOCX title index to the lyric body in source order. Check title spelling and segment boundary against the original document."
+    },
+    {
+      "id": "docx-praise-songs-002",
+      "title": "प्रसंसको योग्य माहान इशवोर",
+      "category": "Praise Songs",
+      "language": "Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 812,
+      "source_paragraph_end": 824,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "प्रसंसको योग्य माहान इशवोर\n(प्रसंसको योग्य माहान इशवोर , आराधनाको योग्य माहान प्रभु) २\n(स्वर्गमा विराजमान हुनुहुने प्रभु ) २\n(तपाईलाइ प्रसंसा तपाइलाई महिमा) २\n(प्रसंसको योग्य माहान इशवोर\nआराधनाको योग्य माहान प्रभु) २\n(स्वर्गमा विराजमान हुनुहुने प्रभु ) २\n(तपाईलाइ प्रसंसा तपाइलाई महिमा) २\n(तपाइको नामको प्रसंसा गर्छु तपाइको गुणको\nतपाइनै राजा तपाईने प्रभु सम्पूर्ण संसारको) २\n(प्रसंसको योग्य माहान इशवोर, आराधनाको योग्य माहान प्रभु) २\n(स्वर्गमा विराजमान हुनुहुने प्रभु ) २\n(तपाईलाइ प्रसंसा तपाइलाई महिमा) ६",
+      "review_status": "Needs title / lyric proofreading",
+      "notes": "Segmented by matching the DOCX title index to the lyric body in source order. Check title spelling and segment boundary against the original document."
+    },
+    {
+      "id": "docx-praise-songs-003",
+      "title": "जीवन यो आराधनाले सजाउदै",
+      "category": "Praise Songs",
+      "language": "Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 825,
+      "source_paragraph_end": 871,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "जीवन यो आराधनाले सजाउदै\n(जीवन यो आराधनाले सजाउदै, तपाई कहाँ आउदै छौ\nदाउदको ढलेको बासस्थान बनाउने तयारी गर्दैछौं)2\nएउटा खाबो छ न्यायको, अर्को खाबो धार्मिकताको - 2\nअनन्तको छ शिहसन, हेर्न हामी औदैछौं\nजीवन यो आराधना सजाउदै, तपाई कहाँ आउदै छौ\n(घेरिएको लाखौँ स्वर्गदुधारू ले येशु तपाइलाई,\nपवित्र पवित्र भन्दै उचाल्दैछ त्यो नाउँलाई) - 2\n(बिना र झ्याली, तुरही बजाउदै,\nदस्तारे बाजामा स्वोर मिलाउदै,)2\nजति जतिलाई बोलाउदै,\nसियोनको महाराजालाइ उचाल्दै, प्रसंसा गाउदैछौँ\nस्वगर्मा जस्तो इच्छा छ तपाईको हामीमा ल्याँदैछौ\nसियोनको महाराजालाइ उचाल्दै, प्रसंसा गाउदैछौँ\nस्वगर्मा जस्तो इच्छा छ तपाईको हामीमा ल्याँदैछौ\nबास्नोस साथमा पखेटा फ़िजाउदै,\nनया कामलाइ हेरी रमाउदै, - 2\nयेशु तपाइको दुलही बनिन हामी आउदैछी\n(जीवन यो आराधनाले सजाउदै, तपाई कहाँ आउदै छौ\nदाउदको ढलेको बासस्थान बनाउने तयारी गर्दैछौं) - 2\nएउटा खाबो छ न्यायको, अर्को खाबो धार्मिकताको -2\nअनन्तको छ शिहसन हेर्न हामी औदैछौं\nजीवन यो आराधनाले सजाउदै, तपाई कहाँ आउदै छौ - 2\n'यशु माथी माथी धेरै माथी बहुनु\n(हा हा हा हा हा\nहा हा हा हा हा हाहा हा) - 2\n('यशु माथी माथी धेरै माथी बहुनु\nमा तल तल अझै तल घटुनु) - 2\nउनको राज्यलाई घोषणा गर्न\nआज्ञा उनको पुरा गर्न\nउनको राज्यलाई घोषणा गर्न\nआज्ञा उनको पुरा गर्न\nयशु माथी माथी धेरै माथी बहुनु\n(हा हा हा हा हा\nहा हा हा हा हा हाहा हा) - 2\n(मेरो इच्छा घटाउदैछु, इच्छा तिम्रो ममा बढाउन\nमेरो द्रीष्टी धमिल्याउछु, तिम्रो द्रीष्टी ममा सङ्गल्याउन) - 2\nमेरो ज्ञानलाई तिम्रो ज्ञानले, मेरो मनलाई तिम्रो मनले\nयो मेरो ज्ञानलाई यशुको ज्ञानले, यो मेरो मनलाई यशुको मनले\nभर्दै छु भर्दै छु हु हुहु हु\nमाथी माथी धेरै माथी बढुनु\nम तल तल अझै तल घटुनु\nउनको राज्यलाई घोषणा गर्न\nआज्ञा उनको पुरा गर्न\nउनको राज्यलाई घोषणा गर्न\nआज्ञा उनको पुरा गर्न ह ह\nयशु माथी माथी धेरै माथी बढ्नु।",
+      "review_status": "Needs title / lyric proofreading",
+      "notes": "Segmented by matching the DOCX title index to the lyric body in source order. Check title spelling and segment boundary against the original document."
+    },
+    {
+      "id": "docx-praise-songs-004",
+      "title": "रमाउने कारण येशूको नाम",
+      "category": "Praise Songs",
+      "language": "Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 872,
+      "source_paragraph_end": 890,
+      "source_song_number": null,
+      "metadata_lines": [
+        "रूखहरू ताली बजाई तालमा ताल मिलाए) २"
+      ],
+      "lyrics_raw": "रमाउने कारण येशूको नाम\n(रमाउने कारण  (येशूको नाम) ३ )२\n(उहाँ आउनुभो मानिस भएर बचाउनुभो क्रूशैमा चढेर) २\n(डाँडाहरू खुशी भई गीत गाए र रमाए\nरूखहरू ताली बजाई तालमा ताल मिलाए) २\nसललल खोला बग्यो चिरी बिरी चरी गायो\nपरमेश्वरको काम देखी सारा प्रकृती रमायो\nसिरिरिरि बतास बग्यो मनको पिर उडाई लग्यो\nनिलो आकाशमा आज मलाई उडु उडु लाग्यो\n(उहाँ आउनुभो मानिस भएर बचाउनुभो क्रूशैमा चढेर) २\n(मृत्यु अनि पुनरुत्थान द्वारा आफ्नो ख्रीष्ट येशूले\nसबै थोकहरू माथी अधिकार प्राप्त गरे) २\nसमुन्द्रका गहिरा गहिरा स्थानहरू वहाँकै हुन\nपृथ्वीका अग्ला अग्ला हिमालहरू वहाँकै हुन\nआकाशका ताराहरू वहाँकै गुनगान गाउँछन\nखोला नाला जंगल झरना सबै वहाँमा रमाउँछन\n(उहाँ आउनुभो मानिस भएर बचाउनुभो क्रूशैमा चढेर) २\n(रमाउने कारण  (येशूको नाम) ३ )२\n(उहाँ मर्नुभो पापलाई लिएर बौरी उठ्नुभो विजय भएर) - २",
+      "review_status": "Needs title / lyric proofreading",
+      "notes": "Segmented by matching the DOCX title index to the lyric body in source order. Check title spelling and segment boundary against the original document."
+    },
+    {
+      "id": "docx-praise-songs-005",
+      "title": "जब प्रभुको आत्मा",
+      "category": "Praise Songs",
+      "language": "Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 891,
+      "source_paragraph_end": 899,
+      "source_song_number": null,
+      "metadata_lines": [
+        "३. जब प्रभुको आत्मा मेरो हृदयमा छ ताली बजाउँछु दाऊद झैं (२)",
+        "ताली बजाउँछुु, ताली बजाउँछुु, ताली बजाउँछुु दाऊद झैं (२)"
+      ],
+      "lyrics_raw": "जब प्रभुको आत्मा\n१. जब प्रभुको आत्मा मेरो हृदयमा छ म गाउँछु दाऊद झैं (२)\nम गाउँछु, म गाउँछु, म गाउँछु दाऊद झैं(२)\n२. जब प्रभुको आत्मा मेरो हृदयमा छ स्तुति गर्छु दाऊद झैं (२)\nस्तुति गर्छु, स्तुति गर्छु, स्तुति गर्छु दाऊद झैं (२)\n३. जब प्रभुको आत्मा मेरो हृदयमा छ ताली बजाउँछु दाऊद झैं (२)\nताली बजाउँछुु, ताली बजाउँछुु, ताली बजाउँछुु दाऊद झैं (२)\n४. जब प्रभुको आत्मा मेरो हृदयमा छ म नाच्छु दाऊद झैं (२)\nम नाच्छु, म नाच्छु, म नाच्छुु दाऊद झैं (२)",
+      "review_status": "Needs title / lyric proofreading",
+      "notes": "Segmented by matching the DOCX title index to the lyric body in source order. Check title spelling and segment boundary against the original document."
+    },
+    {
+      "id": "docx-praise-songs-006",
+      "title": "प्रशंसा, महिमा नेपाली भाकैमा",
+      "category": "Praise Songs",
+      "language": "Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 900,
+      "source_paragraph_end": 915,
+      "source_song_number": null,
+      "metadata_lines": [
+        "(मादलको तालैमा, सारंगी, खैंजडी, बाँसुरी बजाउँदै दिउँला) २",
+        "(मादलको तालैमा, सारंगी, खैंजडी, बाँसुरी बजाउँदै दिउँला) २"
+      ],
+      "lyrics_raw": "प्रशंसा, महिमा नेपाली भाकैमा\n(प्रशंसा, महिमा नेपाली भाकैमा येशूलाई दिउँला) २\n(मादलको तालैमा, सारंगी, खैंजडी, बाँसुरी बजाउँदै दिउँला) २\n(कोइली कुहु गर्दै जयजयकार गर्छ येशूको नाउँलाई\nझरना झररर झर्छ पहाडबाट उनको अनुग्रह झैं) २\nप्रशंसा, महिमा नेपाली भाकैमा येशूलाई दिउँला\nसारंगी रेटौंला आज येशूलाई भेटौंला\nउपस्थितिमा उनको खुशीले नाँचौला\nमादल बजाउँदै हो मनमा वहाँलाई सजाउँदै\nवचन अमृत सुनि हृदयमा राखौंला\nप्रशंसा हाम्रो प्रशंसा येशूलाई नै दिउँला\nसारंगी, खैंजडी, बाँसुरी बजाउँदै दिउँला\n(बतास सिरिरिरि बग्दै मनलाई उडाउँछ येशूतिर नै\nखोला सललल बग्छ तराईतिर उनको करूणा झैं) २\n(प्रशंसा, महिमा नेपाली भाकैमा येशूलाई दिउँला) २\n(मादलको तालैमा, सारंगी, खैंजडी, बाँसुरी बजाउँदै दिउँला) २",
+      "review_status": "Needs title / lyric proofreading",
+      "notes": "Segmented by matching the DOCX title index to the lyric body in source order. Check title spelling and segment boundary against the original document."
+    },
+    {
+      "id": "docx-praise-songs-007",
+      "title": "अनुग्रहको इनार ख्रीष्टको मण्डली",
+      "category": "Praise Songs",
+      "language": "Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 916,
+      "source_paragraph_end": 940,
+      "source_song_number": null,
+      "metadata_lines": [
+        "ताली बजाई खुट्ट हल्लाई आनन्दले नाचिदेउ"
+      ],
+      "lyrics_raw": "अनुग्रहको इनार ख्रीष्टको मण्डली\nअनुग्रहको इनार ख्रीष्टको मण्डली ( होहोहोहो) २\nजाहाबाट उगायेरा पुराउनु छ देश भरि (२)\nखडेरी छ है चारै तिर आत्मानै रुखौने ( होहोहोहो) (२)\nउकाली घाममा सितल नपाए यात्री काहा बिसौने (२)\nअनुग्रहको चौतारी हो मण्डली ( होहोहोहो) (२)\nजाहा आएर बिसौछा थकित्ले आफ्नु भारि (२)\n🎵🎵🎵🎵🎵🎵🎵🎵🎵🎵🎵🎵🎵🎵\nअध्यारो छ है चारै तिर अन्दोनै तुल्याउने ( होहोहोहो) (२)\nजीवनको यात्रा ज्योति नपाए कसरि कटाउने (२)\nसाम्दन माथिको बत्ति हो मण्डली ( होहोहोहो) (२)\nजाहा बाटा चम्कियेरा  छरिनु छ देश भरि (२)\nअनुग्रहको इनार क्रिसट्को मण्डली (२)\nजाहाबाट उगायेरा पुराउनु छ देश भरि (२)\nविजय भन मण्डली Bijaya vana mandali\n( लैवरी लैवरी लैवरी लै लै    लैवरी लैवरी लैवरी लै\nहो ओ ओ...  हो ओ ओ...) २\n१) विजय भन मण्डली उनको राज्य आएको छ\nयेशू हाम्रो माझमा महिमीत बन्नु भएको छ) २\nहात उठाई स्वर खोली आनन्दले गाईदेउ\nएकतामा एउटै प्रेममा येशू नाउमा आइदेउ) २\n२) उनको वचनको शक्तिले बन्धनहरु खोलिएको छ\nमेरो थकित आत्माले नायाँ उमंग पाएको छ) २\nताली बजाई खुट्ट हल्लाई आनन्दले नाचिदेउ\nएकतामा एउटै प्रेममा येशू नाता गाँसीदेउ) २",
+      "review_status": "Needs title / lyric proofreading",
+      "notes": "Segmented by matching the DOCX title index to the lyric body in source order. Check title spelling and segment boundary against the original document."
+    },
+    {
+      "id": "docx-praise-songs-008",
+      "title": "मन यो मान्दैन",
+      "category": "Praise Songs",
+      "language": "Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 941,
+      "source_paragraph_end": 957,
+      "source_song_number": null,
+      "metadata_lines": [
+        "गाओ है मैच्याङ ताली बजाई, सुरमा सुर मिलाई",
+        "गाओ है च्याङबा ताली बजाई ,सुरमा सुर मिलाई"
+      ],
+      "lyrics_raw": "मन यो मान्दैन\nमन यो मान्दैन हो च्याङवा मन यो मान्दैन\nयेशुको निम्ति नगाए सम्म मनै मान्दैन\nदिल यो मान्दैन हो मैच्याङ दिल यो मान्दैन\nयेशुको निम्ति ननाचे सम्म दिले मान्दैन\nगाऔ है च्याङवा मन खोली\nनाचीदेउ है कम्मर कसी\nगाऔ है मैच्याङ दिलै खोली\nनाचीदेउ है कम्मर कसी\nछैन यो मौका अरु कसैलाई (मात्र हामीलाई २)\nआरामै छैन हो मैच्याङ आरामै छैन\nयेशुको निम्ति नगाए सम्म आरामै छैन\nशान्ति नै छैन हो च्याङवा शान्ति नै छैन\nयेशुको निम्ति ननाचे सम्म शान्ति नै छैन\nगाओ है मैच्याङ ताली बजाई, सुरमा सुर मिलाई\nगाओ है च्याङबा ताली बजाई ,सुरमा सुर मिलाई\nछैन यो मौका अरु कसैलाई (मात्र हामीलाई, हामी सबैलाई) २",
+      "review_status": "Needs title / lyric proofreading",
+      "notes": "Segmented by matching the DOCX title index to the lyric body in source order. Check title spelling and segment boundary against the original document."
+    },
+    {
+      "id": "docx-praise-songs-009",
+      "title": "गाऔ स्वरै उचाली",
+      "category": "Praise Songs",
+      "language": "Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 958,
+      "source_paragraph_end": 996,
+      "source_song_number": null,
+      "metadata_lines": [
+        "(गाऔ स्वरै उचाली बजाउँदै ताली) २"
+      ],
+      "lyrics_raw": "गाऔ स्वरै उचाली\n(गाऔ स्वरै उचाली बजाउँदै ताली) २\nहाम्रो परमेश्वरको गरौं न महिमा\n(हाम्रो दुवै हातै उचाली) २\n(हाते मालो गर्दै नाच्दै उफदै, घन घन मादल घन्काउँदै) २\nतनले मनले प्रशंसा गर्दै, (उनको नाउँलाई उचालौ ) २\n(सारंगी र वीणा बाँसुरीको धुनमा, भ्याली र झ्याम्टा बजाउँदै) २\nहामी सबै मिली जुली एकै स्वरमा, ( उनको नाउँलाई उचालौ )२\nयेशूको छातीमा ढुकढुकिन\n(Hummmmmmmm)x2\nverse:- (येशूको छातीमा ढुकढुकिने\nयेशूको आँखैमा बसिरहने)x२\n( प्राणभन्दा प्यारो छ आफ्नो\nरगतले किनेको साइनो\nमाया यो क्रूसको कहिले नमेटिने)x२\n(मण्डली हामी हौँ ख्रीष्ट येशूको\nदुलही हामी हौँ ख्रीष्ट प्रभुको)x२\n( सम्बन्ध गहिरिएको मन मुटु खिलिएको\nप्रेमले उनको कहिले नटुटने यो) x२\nको:- (ए नी ल है )२ भयौं भेला फेरी आज नी ल है\nआए येशू हाम्रो माझ ... .......\n(ए नी ल है )२ गायौंगीत प्रेमको आज नी ल है.........\n(  दिलको राजा येशू राजा) २\nmusic：——————————————\nverse:- (शरीर हामी हौं ख्रीष्ट येशूको, शिर हुनुहुन्छ वहाँ हाम्रो)x२\n( आपसमा गाँसिएको जीवनले भरिएको\nप्रभावले यसको संसारै ढाकिने भो)x२\nको:- (ए नी ल है )२ भयौं भेला फेरी आज नी ल है\nआए येशू हाम्रो माझ ... .......\n(ए नी ल है )२ गायौंगीत प्रेमको आज नी ल है.........\n(  दिलको राजा येशू राजा) २\nआराधना येशु\nअब म घट्दछु, येशु तपाइँ बढ्नुहोस्\nमेरो शिर झुकाउदछु येशु तपाइँ उचालिनुहोस x२\nदिन त केहि छैन येशु मेरोमा\nदिन त येही सक्छु आराधना x२\nआराधना आराधना आराधना येशु x२\nदिन त केहि छैन येशु मेरोमा\nदिन त येही सक्छु आराधना x२ (आराधना आराधना आराधना येशु) x२",
+      "review_status": "Needs title / lyric proofreading",
+      "notes": "Segmented by matching the DOCX title index to the lyric body in source order. Check title spelling and segment boundary against the original document."
+    },
+    {
+      "id": "docx-praise-songs-010",
+      "title": "यशु संगको हिडाई",
+      "category": "Praise Songs",
+      "language": "Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 997,
+      "source_paragraph_end": 1028,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "यशु संगको हिडाई\nयशु संगको हिडाई अति नै रमाईलो -2\nयशु संगको बोलाई झनै आती नै मिठो -2\nआ हा लै लै ..... हि हि हि हि आ हा लै लै\nआ हा लै लै ... हो हो हो हो आ हा लै लै\nसलल खोला बग्दै छ यशुमा मात्र जिवन छ\nसलल खोला बग्दै छ यशुमा मात्र जिवन सांचै हो\nयशुमा मात्र जिवन सांचै हो\nयशु संग जिवन छ है यो जिवन म भित्र बड्दै छ है\nयशु संग जिवन छ है जिवन छ है जिवन छ है\nयो जिवन म भित्र बड्दै छ है बड्दै छ है बड्दै छ है\nआ हा लै लै ..... हि हि हि हि आ हा लै लै\nआ हा लै लै ... हो हो हो हो आ हा लै लै\nरात परेपछी बिहानी हुन्छ यशु संग जिउन असल हुन्छ\nयशु संग सपना छ है सपना म संग पुरा हुँदैछ\nयशु संग सपना छ है सपना छ है सपना छ है\nसपना म संग पुरा हुँदैछ पुरा हुँदैछ पुरा हुँदैछ\nआ हा लै लै ..... हि हि हि हि आ हा लै लै\nआ हा लै लै ... हो हो हो हो आ हा लै लै\nआराधनाको गीता हो\nहो…… होहो…….होहो ….हो..होहो ………\n( आराधनाको गीता हो यो हृदय खोलि गाउछु\nप्रसंसा को संगीता हो यो हृदय भेटि चदौचु ) २\nजसरि   मरभुमी मनन जुटाउनु भो\n(मलाई पनि जुटाउने ऊहा हुनुहुन्छ) २\n(हो…… होहो…….होहो ….हो..होहो ……….) २\n🎵🎵🎵🎵🎵🎵🎵🎵🎵🎵🎵🎵\n(कथा होइन इतियास हो चेला मात्ति मर्कूसको\nलुक यहुनाले दिएका ति गवै सत्य हो) २\nजसरि पाच रोटि र दुइ माछाले पाच हजारलै खुआउनुभो\n(मलाई पनि खुऔने येशु हुनुहुन्छ) २\n(हो…… होहो…….होहो ….हो..होहो ……….)",
+      "review_status": "Needs title / lyric proofreading",
+      "notes": "Segmented by matching the DOCX title index to the lyric body in source order. Check title spelling and segment boundary against the original document."
+    },
+    {
+      "id": "docx-praise-songs-011",
+      "title": "सितार वीणा बाजा बजाई",
+      "category": "Praise Songs",
+      "language": "Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 1029,
+      "source_paragraph_end": 1043,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "सितार वीणा बाजा बजाई\nसितार वीणा बाजा बजाई अघि बढौ मण्डली हो\nबाईबल वचन प्रर्थनाले थर्काईदेऊ संसार यो\n(हाम्रो विजय भएको छ) २\n(वचनको गहिराईमा डुब्दै भिझ्दै जाऊ\nउहाँको चेला भई अरूलाई सिकाउँदै जाअौ) २\n(मृत्युलाई पर सारी जीवनमा पुग्ने हामी) २\n( (हो) ५  (हुम्) ३ ) २\n(आत्माको अगुवाईमा अनन्त रहस्य खोल\nयेशू हुन उद्धारकर्ता सारा विश्वलाई भन) २\n(थरी थरीका भजनले मुक्त्तीको बखान गर) २\n( (हो) ५  (हुम्) ३ ) २\nसितार वीणा बाजा बजाई अघि बढौ मण्डली हो\nबाईबल वचन प्रर्थनाले थर्काईदेऊ संसार यो\n(हाम्रो विजय भएको छ) ४",
+      "review_status": "Needs title / lyric proofreading",
+      "notes": "Segmented by matching the DOCX title index to the lyric body in source order. Check title spelling and segment boundary against the original document."
+    },
+    {
+      "id": "docx-praise-songs-012",
+      "title": "मत गाएर गर्छु प्रसंशा प्रभुको",
+      "category": "Praise Songs",
+      "language": "Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 1044,
+      "source_paragraph_end": 1064,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "मत गाएर गर्छु प्रसंशा प्रभुको\nमत गाएर गर्छु प्रसंशा प्रभुको (२)\nदुइ दिने छोटो जीवनमा\nमत नाचेर गर्छु महिमा प्रभुको (२)\nभोलि फेरी पयिन्छा पयिन्दैना (२)\nबाजा बजाई गर्छु आराधना प्रभुको (२)\nआनन्दित भई उनकै प्रेममा (२)\nएउटा सुन्दर फुललाइ हेर बासना छरी गर्छ महिमा (२)\nमाथिको त्यो झरना लै हेर (२)\nझर झर झरी गर्छ महिमा (२)\nमत गाएर गर्छु प्रसंशा प्रभुको (२)\nदुइ दिने छोटो जीवनमा (२)\nहाम्रो सागर बाधालाइ हेर बिस्वमा मग्न भइ गर्छ महिमा (२)\nजन्गलको त्यी मयुरलाइ हेर (२)\nनाची नाची गर्छ महिमा (२)\nमत गाएर गर्छु प्रसंशा प्रभुको (२)\nदुइ दिने छोटो जीवनमा\nमत नाचेर गर्छु महिमा प्रभुको (२)\nभोलि फेरी पयिन्छा पयिन्दैना (२)\nबाजा बजाई गर्छु आराधना प्रभुको (२)\nआनन्दित भई उनकै प्रेममा (२)",
+      "review_status": "Needs title / lyric proofreading",
+      "notes": "Segmented by matching the DOCX title index to the lyric body in source order. Check title spelling and segment boundary against the original document."
+    },
+    {
+      "id": "docx-praise-songs-013",
+      "title": "नाच न नाच गाउँछु म गीत",
+      "category": "Praise Songs",
+      "language": "Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 1065,
+      "source_paragraph_end": 1076,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "नाच न नाच गाउँछु म गीत\nनाच न नाच गाउँछु म गीत हाँस न हाँस छ हाम्रो जित\nकिन निराश छौ किन उदास छौ\nनिश्चय हामीले नै संसारलाई जित्नेछौं (२)\n१. तिम्रो र मेरो प्रेमको बन्धन जसरी ख्रीष्टसंग छ\nसुन्दर पहाड पवित्र झरना जसरी सृजिएको छ (२)\nहरियाली खेतमा स्वर्गीय भेषमा\nआऔं हामी सबै जाऔं ख्रीष्टीय देशमा (२)\n२. तिम्रो र मेरो उद्धार गर्न येशू संसारमा आए\nबलिदान गरि बन्धनलाई तोडी हामी सबलाई बचाए (२)\nत्यसैले आईदेउ सत्यलाई बुझीदेउ\nख्रीष्टको विजयीमा सबै रमाईदेउ (२)",
+      "review_status": "Needs title / lyric proofreading",
+      "notes": "Segmented by matching the DOCX title index to the lyric body in source order. Check title spelling and segment boundary against the original document."
+    },
+    {
+      "id": "docx-praise-songs-014",
+      "title": "नाच सिकायोउ हो गाउँन सिकायोउ",
+      "category": "Praise Songs",
+      "language": "Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 1077,
+      "source_paragraph_end": 1133,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "नाच सिकायोउ हो गाउँन सिकायोउ\n(नाच सिकायोउ हो गाउँन सिकायोउ)×२\n(अजमरी माया येशु लाउन सिकायोउ)×२\n(हास्न सिकायोउ हो जिउन सिकायोउ)×२\n(जीवनको नदी बाट पिउन सिकायोउ)×२\nसंसारी बजारमा राजै कोही छैन हजारमा\nदिलैले चाहेको राजै ज्यान माया लाएको\n१.(येशू तिम्रो पिरतिको चर्चा चल्यो रे\nतेहि मायाले यहाँ मेरो मनै जल्यो रे)×२\nहोसै छैन दुनियाँले पागल भयो भन्छ\nतिमीसङ्ग हिडदै जादा नौलो कथा बन्छ\nराजै नौलो कथा बन्छ\nसंसारी बजारमा राजै कोही छैन हजारमा\nदिलैले चाहेको राजै ज्यान माया लाएको\n२. हिउदाको रात लामो बिती गएछ\nबसन्तले हृदयको आगन छोए छ)×२\nचारैतिर सुनिन्दैछ ढुकुरको गीत\nपहाड मदेश गाउदै हिड्छु मेरो प्रेमीसित\nराजै मेरो प्रेमीसित\nबासना येशुको मनै मोहनी लगाउने\nकस्तो यो अङालो सबै डरलाई भगाउने\n(नाच सिकायोउ हो गाउँ न सिकायोउ)×२\n(अजमरी माया यशु लाउन सिकायोउ)×२\n(हास्न सिकायोउ हो जिउन सिकायोउ)×२\n(जीवनको नदी बाट पिउन सिकायोउ) × २\nसंसारी बजारमा राजै कोही छैन हजारमा\nदिलैले चाहेको राजै ज्यान माया लाएको\nआँखैमा राख्छु मेरो येशू\nला ला ला ला ला .. ला ला ला ला ला\nला ला ला ला ला ला\nला ला ला ला ला .. ला ला ला ला ला\nला ला ला ला ला ला\nआँखैमा राख्छु मेरो येशू\nमनै मा राख्छु मेरो येशू\nहँ आँखैमा राख्छु मेरो येशू\nमनै मा राख्छु मेरो येशू\nपरेलीमा सजाउछु मेरो येशू\nपरेलीमा सजाउछु मेरो येशू\nला ला ला ला ला .. ला ला ला ला ला\nला ला ला ला ला ला\nला ला ला ला ला .. ला ला ला ला ला\nला ला ला ला ला ला\n====Music NCSM ====\nगुराँस फूल्ने पाखैं मा छ येशूजी को छायाँ\nछायाँ भित्र लुकेको छ येशू जी को मायाँ\nहँ गुराँसफूल्ने पाखैंमा छ येशूजीको छायाँ\nछायाँ भित्र लुकेको छ येशू जी को मायाँ\nछायाँ भित्र लुकेको छ येशू जी को मायाँ\nआँखैमा राख्छु मेरो येशू\nमनै मा राख्छु मेरो येशू\nपरेलीमा सजाउछु मेरो येशू\nपरेलीमा सजाउछु मेरो येशू\nला ला ला ला ला .. ला ला ला ला ला\nला ला ला ला ला ला\nला ला ला ला ला .. ला ला ला ला ला\nला ला ला ला ला ला",
+      "review_status": "Needs title / lyric proofreading",
+      "notes": "Segmented by matching the DOCX title index to the lyric body in source order. Check title spelling and segment boundary against the original document."
+    },
+    {
+      "id": "docx-worship-songs-001",
+      "title": "येशू तिम्रो प्रेमविना बाच्न सक्दिन",
+      "category": "Worship Songs",
+      "language": "Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 1160,
+      "source_paragraph_end": 1177,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "येशू तिम्रो प्रेमविना बाच्न सक्दिन\nयेशू तिम्रो प्रेमविना बाच्न सक्दिन\nयेशू तिम्रो प्रेमविना जीउन सक्दिन\nयेशू तिम्रो प्रेमविना अटाउन सक्दिन\nयेशू तिम्रो प्रेमविना रहन सक्दिन\nयेशू तिम्रो प्रेमबाट छुट्‌न सक्दिन\nजस्तो छु त्यस्तै आउँछु  र  चढ़ाउँछु जीउँदो बलिदानहरू (२)\nयेशू तिम्रो प्रेमबाट हराउन सक्दिन\nयेशू तिम्रो प्रेमबाट लुक्न सक्दिन\nयेशू तिम्रो प्रेमबाट भाग्न सक्दिन\nआमिन्‌... आमिन्‌... आमिन्‌... आमिन्‌...\nजस्तो छु त्यस्तै आउँछु र चडाउँछु जीउँदो बलिदानहरू (२)\nMukut pahirauxau thuma tapailai\nमुकुट पहिर्याऊंछौ थुमा तपाईंलाई  २\nतपाईंकोमा अधिकार छ, सबै मोहोरहरू खोल्ने\nतपाईं मात्र सिद्ध, पवित्र\nहामी धोइएका छौँ थुमाको रगतले\n(  हुन दुलही तपाईंको सदालाई )२",
+      "review_status": "Needs title / lyric proofreading",
+      "notes": "Segmented by matching the DOCX title index to the lyric body in source order. Check title spelling and segment boundary against the original document."
+    },
+    {
+      "id": "docx-worship-songs-002",
+      "title": "तपाईको छेउमा, तपाईको छेउमा,",
+      "category": "Worship Songs",
+      "language": "Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 1178,
+      "source_paragraph_end": 1198,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "तपाईको छेउमा, तपाईको छेउमा,\nतपाईको छेउमा, तपाईको छेउमा,\nतपाईको नजिक, अँगालोभित्र राख्नोस मलाई\nबुवाले जस्तै, मित्रले जस्तै,\nतपाईको नजिक, अँगालोभित्र, राख्नोस मलाई\nअरु कतै पनि, मिल्दैन विश्राम,\nयो आत्माले तपाईमा नै विश्राम पाउँछ\nअरु कतै पनि मेट्दैन तृष्णा,\nयो मेरो प्राण तपाईमा नै तृप्त हुन्छ,\nयसैले छेउमा, तपाईको छेउमा,\nतपाईको नजिक, अँगालोभित्र, राख्नोस मलाई\nबुवाले जस्तै, मित्रले जस्तै,\nतपाईको नजिक, अँगालोभित्र, राख्नोस मलाई\nअरु कतै पनि, हुँदैन चोट निको,\nयेशू तपाईमा नै हृदय निको हुन्छ,\nअरु कतै पनि, मिल्दैन सन्तुष्टि\nयेशू तपाईमा नै आत्मा सन्तुष्ट हुन्छ\nयसैले छेउमा, तपाईको छेउमा,\nतपाईको नजिक, अँगालोभित्र, राख्नोस मलाई\nबुवाले जस्तै, मित्रले जस्तै,\nतपाईको नजिक, अँगालोभित्र, राख्नोस मलाई",
+      "review_status": "Needs title / lyric proofreading",
+      "notes": "Segmented by matching the DOCX title index to the lyric body in source order. Check title spelling and segment boundary against the original document."
+    },
+    {
+      "id": "docx-worship-songs-003",
+      "title": "भागेर कहाँ जाउँ",
+      "category": "Worship Songs",
+      "language": "Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 1199,
+      "source_paragraph_end": 1206,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "भागेर कहाँ जाउँ\nभागेर कहाँ जाउँ म, अन्तमा तपाई नै चाहिन्छ\nलुकेर कहाँ लुकुं म, ज्योती तपाई नै हुनुहुन्छ\nभागेर कहाँ जाउँ म, अन्तमा तपाई नै चाहिन्छ\nलुकेर कहाँ लुकुं म , ज्योती तपाई नै हुनुहुन्छ\nआकाशमा पनि तपाई, गहिराईमा पनि तपाई\nयो भीडमा पनि तपाई, एकन्तामा पनि तपाई\nहुनुहुन्छ येशु हुनुहुन्छ",
+      "review_status": "Needs title / lyric proofreading",
+      "notes": "Segmented by matching the DOCX title index to the lyric body in source order. Check title spelling and segment boundary against the original document."
+    },
+    {
+      "id": "docx-worship-songs-004",
+      "title": "म तृषित छु",
+      "category": "Worship Songs",
+      "language": "Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 1207,
+      "source_paragraph_end": 1214,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "म तृषित छु\nम तृषित छु\nम भोको छु\nमलाई तृप्त बनाउनुहोस्\nआउ पवित्र आत्मा आउ पवित्र आत्मा आउ\nफेरि एकपल्ट मलाई ताजा बनाउनुहोस्\nफेरि एकपल्ट मलाई नयाँ ल्याउनुहोस्\nआउ पवित्र आत्मा आउ पवित्र आत्मा आउ",
+      "review_status": "Needs title / lyric proofreading",
+      "notes": "Segmented by matching the DOCX title index to the lyric body in source order. Check title spelling and segment boundary against the original document."
+    },
+    {
+      "id": "docx-worship-songs-005",
+      "title": "म मेरो मुहारलाई",
+      "category": "Worship Songs",
+      "language": "Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 1215,
+      "source_paragraph_end": 1227,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "म मेरो मुहारलाई ( 3rd Fret G = A#)\n(म मेरो मुहारलाई माथि उठाउछु जाहा तपाईको उपिस्तिथ छ\n(म मेरो प्राथना माथि उठाउछु जाहा तपाईको उपिस्तिथ छ म\n(अनि कराउदै म गाउछु हे परमेश्वर तपाईलाई प्रसंशा\nअनि कराउदै म गाउछु हे परमेश्वर तपाईलाई मिहमा) २\n(हे परमेश्वर तपाईको दोका अगी उिभन्छु म\nतपाईले मेरो आवाज जब सम्म सुन्नु हुन्न) २\n(अनि कराउदै म गाउछु हे परमेश्वर तपाईलाई प्रसंशा\nअनि कराउदै म गाउछु हे परमेश्वर तपाईलाई मिहमा) २\nमेरो हातलाई माथि उठाउछु जाहा तपाईको उपिस्तथी छ\nम मेरो विश्वासलाई माथि उठाउछु जाहा तपाइको उपिस्तथी छ)२\n(अनि कराउदै म गाउछु हे परमेश्वर तपाईलाई प्रसंशा\nअनि कराउदै म गाउछु हे परमेश्वर तपाईलाई मिहमा) २",
+      "review_status": "Needs title / lyric proofreading",
+      "notes": "Segmented by matching the DOCX title index to the lyric body in source order. Check title spelling and segment boundary against the original document."
+    },
+    {
+      "id": "docx-worship-songs-006",
+      "title": "सोध्ने आँ ट छैन",
+      "category": "Worship Songs",
+      "language": "Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 1228,
+      "source_paragraph_end": 1245,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "सोध्ने आँ ट छैन\n(सोध्ने आँट छैन, कित गरुङ्गो त्यो क्रूस, तपाईंले बोक्नुभयो\nवा कलबरीको बाटो, धर्मराऊंदै कितीचोटी लड्नुभयो) २\nत्यो डाँडाको चर्को घाममा, एउटै कुरो माग्नुभयो\n(सारै तिर्खा लाग्यो ! थोरै पानी देउन !,\nहेर घाँटी सुक्यो ! केही पिउन देउन !) २\nMusic............x...............x...............x\nहो हो हो.... हो हो.... हो हो.... हो हो.... हो\n(आफ्नो सब पराया भए, साथीसंगी टाढा गए,\nसंगै साथै हिड्नेहरु तपाईलाई नचिन्ने भए) २\n(जुनहातलाई रोटी दिय,त्यै हातले ढुंगा हाने) २\n(र पनी भन्न छोडेनौ,माफै भो साथी तिमीलाई\nमुख खोली बाचाँ तोडेनौं, मायाले हेरऊे मलाई) २\n(झुक्दै छ यो शिर त्यो क्रूसको अघी,बग्दैछ हेर रगतको नदी)२\nपृथ्वी र स्वर्ग थर्काउंदै चर्को आवाज गुञ्जीयो\n(पिता हेर्नु हवस् सबै पूरा भयो,\nमैले जितेकोछु, मृत्यू हारी गयो) २\nहो हो हो.... हो हो.... हो हो.... हो हो.... हो",
+      "review_status": "Needs title / lyric proofreading",
+      "notes": "Segmented by matching the DOCX title index to the lyric body in source order. Check title spelling and segment boundary against the original document."
+    },
+    {
+      "id": "docx-worship-songs-007",
+      "title": "हे स्वर्गीय पिता तेरे,",
+      "category": "Worship Songs",
+      "language": "Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 1246,
+      "source_paragraph_end": 1252,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "हे स्वर्गीय पिता तेरे,\n1. हे स्वर्गीय पिता तेरे, नाम की स्तुति हो,\nहे जीवन दहता तेरे सन्मुख आते हम, (२)\nआराधना … हो…   आराधना\n2.  तेरे सिवा कोई नहीं आराधना के योग्य\nतेरे सामान कोई नहीं स्वर्ग में या पुर्थ्वी में --- (२)\nकोही छैन kohi chhaina",
+      "review_status": "Needs title / lyric proofreading",
+      "notes": "Segmented by matching the DOCX title index to the lyric body in source order. Check title spelling and segment boundary against the original document."
+    },
+    {
+      "id": "docx-worship-songs-008",
+      "title": "कोही छैन",
+      "category": "Worship Songs",
+      "language": "Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 1253,
+      "source_paragraph_end": 1262,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "कोही छैन (२)  , हृदयले येशु झै चाहेको (२) ,\nअब त बाच्न पनि  , सक्दिन म तपाई बिना (२)\nहर पल मलाई येशु चाहिन्छ (२)\nकोही छैन हृदयले चाहेको (२)\nहृदयले येशु झै चाहेको (२)\nपवित्र आत्मा ममा आई देऊ\nहृदयका घाऊलाई अब हटाई देऊ (२)\nकोही छैन हृदयले चाहेको (२)\nहृदयले येशु झै चाहेको (२)\nमलाई नयाँ (२) बनाऊ (४)",
+      "review_status": "Needs title / lyric proofreading",
+      "notes": "Segmented by matching the DOCX title index to the lyric body in source order. Check title spelling and segment boundary against the original document."
+    },
+    {
+      "id": "docx-worship-songs-009",
+      "title": "अरु कोई छैन आदर को योग्य",
+      "category": "Worship Songs",
+      "language": "Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 1263,
+      "source_paragraph_end": 1277,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "अरु कोई छैन आदर को योग्य\nअरु कोई छैन आदर को योग्य\nएकमात्र मालिक तपाईं\nअरु कोई छैन सिंहासनको योग्य\nएक मात्र राजा तपाईं\nसारा आदर सारा महिमा तिम्रै तिम्रै\n*********************************************\nअरु कोइ छैन महिमा को एउटै\nएक मत्र प्रभु तपाईं\nअरु कोइ छैन निष्कलंक पबित्र\nएक मात्र थुमा तपाईं\nसारा आदर सारा महिमा तिम्रै तिम्रै\n*********************************************\nनाउ उनको उच्च   नाउ उनको उच्च   नाउ उनको उच्च\nनाउ येशु नाउ उन्को उच्च  नाउ उन्को उच्च",
+      "review_status": "Needs title / lyric proofreading",
+      "notes": "Segmented by matching the DOCX title index to the lyric body in source order. Check title spelling and segment boundary against the original document."
+    },
+    {
+      "id": "docx-worship-songs-010",
+      "title": "पवित्र आत्मा आऊ",
+      "category": "Worship Songs",
+      "language": "Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 1278,
+      "source_paragraph_end": 1283,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "पवित्र आत्मा आऊ\nपवित्र आत्मा आऊ, पवित्र आत्मा आऊ\nमलाई लैजाउ, येशुको चरणमा\nपवित्र आत्मा आऊ\nशिर झुकाउँदै दण्डवद गर्दै, आउछु तपाईको चरणमा\nकेवल तिम्रै लागि , येशु तिम्रै लागि, शिर झुकाउँदछु",
+      "review_status": "Needs title / lyric proofreading",
+      "notes": "Segmented by matching the DOCX title index to the lyric body in source order. Check title spelling and segment boundary against the original document."
+    },
+    {
+      "id": "docx-worship-songs-011",
+      "title": "परम प्रभु मेरो गोठालो हुन्",
+      "category": "Worship Songs",
+      "language": "Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 1284,
+      "source_paragraph_end": 1290,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "परम प्रभु मेरो गोठालो हुन्\n(परम प्रभु मेरो गोठालो हुन्) २\nमलाई केहि को मलाई केहि को खाँचो छैन\n(उहाँले मेरो पाईलाहरूलाई चिप्लन दिनुहुन्न) २\n(सुख चैनको पानी छेउ डोर्याउनुहुन्छ) २\n(उहाँले मेरो शिरलाई तेलले अभिषेक गर्नुहुन्छ) २\n(मेरो कचौरा भरिएर पोखिदछ) २",
+      "review_status": "Needs title / lyric proofreading",
+      "notes": "Segmented by matching the DOCX title index to the lyric body in source order. Check title spelling and segment boundary against the original document."
+    },
+    {
+      "id": "docx-worship-songs-012",
+      "title": "रोकिन्दिन गर्न तपाईलाई आराधना",
+      "category": "Worship Songs",
+      "language": "Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 1291,
+      "source_paragraph_end": 1315,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "रोकिन्दिन गर्न तपाईलाई आराधना\nरोकिन्दिन गर्न तपाईलाई आराधना\nम रोकिन्दिन गर्न तपाईलाई आराधना\nआराधना आराधना\nआराधना हा हा यशु लाई\nआराधना आराधना\nआराधना हा हा यशु लाई\nम रोकिन्दिन गर्न तपाईलाई\nआराधना आराधना\nम रोकिन्दिन गर्न तपाईलाई आराधना\nम रोकिन्दिन गर्न तपाईलाई आराधना\nआराधना आराधना\nआराधना हा हा यशु लाई\nआराधना आराधना\nआराधना हा हा यशु लाई\n('कसरी म चुप बसु\nयशु तपाईको अनुग्रहलाई देखि\n'कसरी पछी हटु म\nयशु तपाईको बलिदानलाई सम्झी) - 2\nम रोकिन्दिन गर्न तपाईलाई आराधना\nम रोकिन्दिन गर्न तपाईलाई आराधना\nआराधना आराधना\nआराधना हा हा यशु लाई\nआराधना आराधना\nआराधना हा हा यशु लाई",
+      "review_status": "Needs title / lyric proofreading",
+      "notes": "Segmented by matching the DOCX title index to the lyric body in source order. Check title spelling and segment boundary against the original document."
+    },
+    {
+      "id": "docx-worship-songs-013",
+      "title": "मेरो हृदयको मूर्तिहरुलाई",
+      "category": "Worship Songs",
+      "language": "Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 1316,
+      "source_paragraph_end": 1341,
+      "source_song_number": null,
+      "metadata_lines": [
+        "२३८                          स्केल D, ताल /4"
+      ],
+      "lyrics_raw": "मेरो हृदयको मूर्तिहरुलाई\nमेरो हृदयको मूर्तिहरुलाई भत्काई दिनुहोस\nर तिनीहरुको बेदिहरुलाई टुक्राई दिनुहोस\nतपाई मात्र मेरो दुल्हा मेरो आत्माको प्रे मी\nतपाई बाहेक अरु छैन मेरो आत्माको प्रेमी मेरो शरीरको मोहहरुलाई हटाई दिनुहोस\nतपाइको ठाउँ लिने सबैथोक मेटाई दिनुहोस\nतपाई मात्र मेरो दुल्हा मेरो आत्माको प्रेमी तपाई बाहेक अरु छैन मेरो आत्माको प्रेम\nयेशु तपाइलाई मेरो हृदयको सारा भक्ति\nउचा. . लिनु होस सबभन्दा माथी - 2\n**********************************************\nमेरो हृदयको सिंहासनमा राज गर्नुहोस\nमेरो जीवनको तपाई मालिक डोर्याउनुहोस्\nतपाई मात्र मेरो दुल्हा मेरो आत्माको\nतपाई बाहेक अरु छैन मेरो आत्माको प्रेमी\nमेरो हृदयको मूर्तिहरुलाई भत्काई दिनुहोस\nतिनीहरुको बेदिहरुलाई टुक्राई दिनुहोस\nतपाई मात्र मेरो दुल्हा मेरो आत्माको\nतपाई बाहेक अरु छैन मेरो आत्माको प्रे मी\nयेशु तपाइलाई मेरो हृदयको सारा भक्ति\nउचालिनु होस सबभन्दा माथी 3\nनजीक - नजीक\n२३८                          स्केल D, ताल /4\n[ नजीक - नजीक येशूको (२)\nआएर मात्र होइन, छोएर मात्र होइन (२)\nमलाईं हृदयमा लुकाऊ, मलाई हृदयमा अटाऊ] ३\nनजीक नजीक येशूको (२)",
+      "review_status": "Needs title / lyric proofreading",
+      "notes": "Segmented by matching the DOCX title index to the lyric body in source order. Check title spelling and segment boundary against the original document."
+    },
+    {
+      "id": "docx-worship-songs-014",
+      "title": "झरी पठाऊ",
+      "category": "Worship Songs",
+      "language": "Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 1342,
+      "source_paragraph_end": 1351,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "झरी पठाऊ\nझरी पठाऊ (४)\nहृदये भिजाउने, आत्मालाई धुने (२)\nपबित्र आत्माको झरी पठाऊ (२)                                                                                            झरी पठाऊ (४)\nहृदये भिजाउने, आत्मालाई धुने (२)\nपबित्र आत्माको झरी पठाऊ (२)\nआगो पठाऊ (४)\nहृदये जलाउने, आत्मालाई खार्ने (२)\nपबित्र आत्माको आगो पठाऊ (२)\nपबित्र आत्माको झरी पठाऊ (३)",
+      "review_status": "Needs title / lyric proofreading",
+      "notes": "Segmented by matching the DOCX title index to the lyric body in source order. Check title spelling and segment boundary against the original document."
+    },
+    {
+      "id": "docx-worship-songs-015",
+      "title": "सारा सृष्टिको मालिक तपाईंलाई",
+      "category": "Worship Songs",
+      "language": "Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 1352,
+      "source_paragraph_end": 1360,
+      "source_song_number": null,
+      "metadata_lines": [
+        "प्रशंसा, आदर हुनेछ त्यहाँ हाम्रा परम प्रेमी पितालाई) (२)"
+      ],
+      "lyrics_raw": "सारा सृष्टिको मालिक तपाईंलाई\n(ह ह ह हल्लेलूयाह, आमिन्‌)\nको. सारा सृष्टिको मालिक तपाईंलाई, सारा सृष्टिको रक्षक तपाईंलाई\nहाम्रो हृदय समेतले आदर प्रणाम्‌, सदैव होस्‌ तपाईंको गुणगान\nह ह ह हल्लेलूयाह (७) आमिन्‌\n१.  (सब संसार टलेर जाने‌छ, टल्ने छैन तपाईंको वचन\nबितेर जानेछ यो जीवन, तर विश्वासी मर्दैन कहिले) (२)\n२.  (नयाँ संसार र स्वर्ग हुनेछ विश्वास गर्ने सबैको निम्ति\nप्रशंसा, आदर हुनेछ त्यहाँ हाम्रा परम प्रेमी पितालाई) (२)",
+      "review_status": "Needs title / lyric proofreading",
+      "notes": "Segmented by matching the DOCX title index to the lyric body in source order. Check title spelling and segment boundary against the original document."
+    },
+    {
+      "id": "docx-worship-songs-016",
+      "title": "आधार र भक्ति महिमा",
+      "category": "Worship Songs",
+      "language": "Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 1361,
+      "source_paragraph_end": 1382,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "आधार र भक्ति महिमा\n(आधार र भक्ति महिमा होस थूमा लाई\nसिध्द पवित्र हाम्रो दुलहा लाई)२\n(तपाइ को नाऊ छ अति माथी\nयेशु को नाऊ छ शक्तिसाली)२\n(यसैले सीर झुकाएर\nआराधना चढाएर)२\n(दण्डवात संधै येशु लाइ)२\n(स्तुति प्रसंसा हृदयले येशु लाइ\nल्याउनु होस राज्य हाम्रो बिचमा)२\n(तपाइ को नाऊ छ अति माथी\nयेशु को नाऊ छ शक्तिसाली)२\n(यसैले सीर झुकाएर\nआराधना चढाएर)२\n(दण्डवात संधै येशु लाइ)२\n(येशु लाइ महिमा\nयेशु लाइ प्रशंसा)२\n(तपाइ को नाऊ छ अति माथी\nयेशु को नाऊ छ शक्तिसाली)२\n(यसैले सीर झुकाएर\nआराधना चढाएर)२\n(दण्डवात संधै येशु लाइ)२",
+      "review_status": "Needs title / lyric proofreading",
+      "notes": "Segmented by matching the DOCX title index to the lyric body in source order. Check title spelling and segment boundary against the original document."
+    },
+    {
+      "id": "docx-worship-songs-017",
+      "title": "भनु म कसरी हृदयको गहिराई",
+      "category": "Worship Songs",
+      "language": "Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 1383,
+      "source_paragraph_end": 1403,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "भनु म कसरी हृदयको गहिराई\nभनु म कसरी हृदयको गहिराई, छुनु भयो यशुले\nभनु म कसरी हृदयको गहिराई, छुनु भयो यशुले\nयशुले...\nजिवनको बाटो यो अन्धयारो थियो जो, भर्नु भयो ज्योतिले\nजिवनको बाटोयो अन्धयारो थियो जो, भर्नु भयो ज्योतिले\nज्योतिले...\n(यसैले जोडिन्छु तिमीसंग\nबाच्ने आधार तिमीनै हौ\nमेटिन्छ गहिरो तृष्ना मेरो\nपिउने ईनार तिमीनै हौ\nपिउने ईनार तिमीनै हौ) - २\n(तिमीले जस्तो कसैले मेटाउदैन तृष्ना\nतिमीले जस्तो कसैले छुदैन यो हृदयलाई) - २\n(जति गहिरिन्छु म आफैलाई हराउछु\nआफैलाई हराउदा म तिमीलाई भेटाउछु) - २\n(यसैले जोडिन्छु तिमीसंग\nबाच्ने आधार तिमीनै हौ\nमेटिन्छ गहिरो तृष्ना मेरो\nपिउने ईनार तिमीनै हौ\nपिउने ईनार तिमीनै हौ) - २",
+      "review_status": "Needs title / lyric proofreading",
+      "notes": "Segmented by matching the DOCX title index to the lyric body in source order. Check title spelling and segment boundary against the original document."
+    },
+    {
+      "id": "docx-worship-songs-018",
+      "title": "नदि है बग्यो",
+      "category": "Worship Songs",
+      "language": "Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 1404,
+      "source_paragraph_end": 1414,
+      "source_song_number": null,
+      "metadata_lines": [
+        "२. (मादलको तालले दिन्छ, उनलाई आनन्द)×२"
+      ],
+      "lyrics_raw": "नदि है बग्यो\nनदि है बग्यो सल ल सल ल\nआराधनाको नदि है बग्यो सल ल\n१. (सारा स्रिस्टि ले नै गाउछ, उनको प्रसंसा)×२\n(मेरो हृदयले नै गाउछ, उनैको महानत)×२\nनदि है बग्यो सल ल सल ल\nआराधनाको नदि है बग्यो सल ल\n२. (मादलको तालले दिन्छ, उनलाई आनन्द)×२\n(बासुरीको सुरले गाउछ, उनको कृपा)×२\nनदि है बग्यो सल ल सल ल\nआराधनाको नदि है बग्यो सल ल",
+      "review_status": "Needs title / lyric proofreading",
+      "notes": "Segmented by matching the DOCX title index to the lyric body in source order. Check title spelling and segment boundary against the original document."
+    },
+    {
+      "id": "docx-worship-songs-019",
+      "title": "मेरो हृदयमा लिइ आउँछु गहिरो तृष्णा",
+      "category": "Worship Songs",
+      "language": "Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 1415,
+      "source_paragraph_end": 1421,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "मेरो हृदयमा लिइ आउँछु गहिरो तृष्णा\nमेरो हृदयमा लिइ आउँछु गहिरो तृष्णा\nप्रभु तपाईंको मुहार हेर्ने चाहना\nआवाज दिनुहोस् हृदयमा मेरो दिनहु                             चाहन्छु तपाईंसँगै एकमनको हुन\nविश्वका आधारभूत सिद्धान्तहरू                                   बाट पर्न चाहदिन अन्योलमा                                 तपाईंको वचन हो चरण अख्तियारजहाँ                              जरा गाडेर खडा हुन्छु, म\n(मलाई हटाउन नदिनुहोस मेरो नजरहरू                               हे येशू तपाईको महिमित मुहारबाट) २                             (म त दिनभरी तपाईंलाई प्रशन्न पार्न चाहन्छु                       तपाईको उपस्थितिमा जिएर) २",
+      "review_status": "Needs title / lyric proofreading",
+      "notes": "Segmented by matching the DOCX title index to the lyric body in source order. Check title spelling and segment boundary against the original document."
+    },
+    {
+      "id": "docx-hindi-worship-songs-collection",
+      "title": "Hindi Worship Songs — source collection (not yet split)",
+      "category": "Hindi Worship Songs",
+      "language": "Hindi/Nepali",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 1424,
+      "source_paragraph_end": 1441,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "HINDI WORSHIP SONGS COLLECTION\nहे स्वर्गीय पिता तेरे, नाम की स्तुति हो\nहे स्वर्गीय पिता तेरे,\n1. हे स्वर्गीय पिता तेरे, नाम की स्तुति हो,\nहे जीवन दहता तेरे सन्मुख आते हम, (२)\nआराधना … हो…   आराधना\n2.  तेरे सिवा कोई नहीं आराधना के योग्य\nतेरे सामान कोई नहीं स्वर्ग में या पुर्थ्वी में --- (२)\nतपाई यहाँ हुनुहुन्छ\nताल ४/४\nतपाई यहाँ हुनुहुन्छ, म गर्छु आराधना तपाई यहाँ काम गर्नुहुन्छ, म गर्छु आराधना\nतपाई बाटो बनाउने, आश्चर्य गर्ने बाचा निभाउने, अन्धकारमा ज्योति प्रभु तपाई हुनुहुन्छ\nतपाई यहाँ हृदय छुनुहुन्छ, म गर्छु आराधना तपाई यहाँ निको पार्नुहुन्छ, म गर्छु आराधना\nतपाई यहाँ जीवन मोड्नुहुन्छ, म गर्छु आराधना तपाई यहाँ हृदय जोड्नुहुन्छ, म गर्छु आराधना\nतपाई बाटो बनाउने, आश्चर्य गर्ने बाचा निभाउने, अन्धकारमा ज्योति प्रभु तपाई हुनुहुन्छ\nतपाई हुनुहुन्छ, तपाई हुनुहुन्छ तपाई हुनुहुन्छ, तपाई हुनुहुन्छ\n(मैले नदेख्दा काम गर्नुहुन्छ थाहै नगर्दा काम गर्नुहुन्छ कहिल्यै रोकिनुहुन्न, कहिल्यै रोकिनुहुन्न) (४)",
+      "review_status": "Needs song-by-song splitting",
+      "notes": "Kept intact because the title/lyric boundaries need a separate manual review."
+    },
+    {
+      "id": "docx-english-worship-songs-collection",
+      "title": "English Worship Songs — source collection (not yet split)",
+      "category": "English Worship Songs",
+      "language": "English",
+      "source": "PRAISE AND SONGS COLLECTION.docx",
+      "source_paragraph_start": 1444,
+      "source_paragraph_end": 1785,
+      "source_song_number": null,
+      "metadata_lines": [],
+      "lyrics_raw": "ENGLISH WORSHIP SONGS COLLECTION\nHere I Am To Worship\nWhat A Beautiful Name It Is\nI Surrender\nThis Is Amazing Grace\n\"Above All\"\n10,000 Reasons\nHere I Am To Worship\nLight of the world\nYou stepped down into darkness\nOpened my eyes, let me see\nBeauty that made this heart adore You\nHope of a life spent with You\nHere I am to worship\nHere I am to bow down\nHere I am to say that You're my God\nYou're altogether lovely\nAltogether worthy\nAltogether wonderful to me\nKing of all days\nOh, so highly exalted\nGlorious in heaven above\nHumbly You came to the earth You created\nAll for love's sake became poor\nHere I am to worship\nHere I am to bow down\nHere I am to say that You're my God\nYou're altogether lovely\nAltogether worthy\nAltogether wonderful to me\nWell, I'll never know how much it cost\nTo see my sin upon that cross\nWell, I'll never know how much it cost\nTo see my sin upon that cross\nWell, I'll never know how much it cost\nTo see my sin upon that cross\nWell, I'll never know how much it cost\nTo see my sin upon that cross\nWhat A Beautiful Name It Is\nVerse 1\nYou were the Word at the beginning\nOne with God the Lord Most High\nYour hidden glory in creation\nNow revealed in You our Christ\nChorus 1\nWhat a beautiful Name it is\nWhat a beautiful Name it is\nThe Name of Jesus Christ my King\nWhat a beautiful Name it is\nNothing compares to this\nWhat a beautiful Name it is\nThe Name of Jesus\nVerse 2\nYou didn’t want heaven without us\nSo Jesus You brought heaven down\nMy sin was great Your love was greater\nWhat could separate us now\nChorus 2\nWhat a wonderful Name it is\nWhat a wonderful Name it is\nThe Name of Jesus Christ my King\nWhat a wonderful Name it is\nNothing compares to this\nWhat a wonderful Name it is\nThe Name of Jesus\nWhat a wonderful Name it is\nThe Name of Jesus\nBridge\nDeath could not hold You\nThe veil tore before You\nYou silence the boast of sin and grave\nThe heavens are roaring\nThe praise of Your glory\nFor You are raised to life again\nYou have no rival\nYou have no equal\nNow and forever God You reign\nYours is the kingdom\nYours is the glory\nYours is the Name above all names\nChorus 3\nWhat a powerful Name it is\nWhat a powerful Name it is\nThe Name of Jesus Christ my King\nWhat a powerful Name it is\nNothing can stand against\nWhat a powerful Name it is\nThe Name of Jesus\nTags\nWhat a powerful Name it is The Name of Jesus\nWhat a powerful Name it is The Name of Jesus\nI Surrender\nHere I am\nDown on my knees again\nSurrendering all\nSurrendering all\nAnd find me here\nLord as You draw me near\nDesperate for You\nDesperate for You\nI surrender\nDrench my soul\nAs mercy and grace unfold\nI hunger and thirst\nI hunger and thirst\nWith arms stretched wide\nI know You hear my cry\nSpeak to me now\nSpeak to me now\nI surrender\nI surrender\nI wanna know You more\nI wanna know You more\nI surrender\nI surrender\nI wanna know You more\nI wanna know You more\nLike a rushing wind\nJesus breathe within\nLord have Your way\nLord have Your way in me\nLike a mighty storm\nStir within my soul\nLord have Your way\nLord have Your way in me\nLike a rushing wind\nJesus breathe within\nLord have Your way\nLord have Your way in me\nLike a mighty storm\nStir within my soul\nLord have Your way\nLord have Your way in me\nLike a rushing wind\nJesus breathe within\nLord have Your way\nLord have Your way in me\nLike a mighty storm\nStir within my soul\nLord have Your way\nLord have Your way in me\nLord have Your way\nLord have Your way in me\nI surrender\nI surrender\nI wanna know You more\nI wanna know You more\nI surrender\nI surrender\nI wanna know You more\nI wanna know You more\nThis Is Amazing Grace\nWho breaks the power of sin and darkness?\nWhose love is mighty and so much stronger?\nThe King of glory, the King above all kings\nWho shakes the whole earth with holy thunder?\nAnd leaves us breathless in awe and wonder?\nThe King of glory, the King above all kings\nThis is amazing grace\nThis is unfailing love\nThat You would take my place\nThat You would bear my cross\nYou laid down Your life\nThat I would be set free\nOh, Jesus, I sing for\nAll that You've done for me\nWho brings our chaos back into order?\nWho makes the orphans a son and daughter?\nThe King of glory, the King of glory\nWho rules the nations with truth and justice\nShines like the sun in all of its brilliance\nThe King of glory, the King above all kings\nThis is amazing grace\nThis is unfailing love\nThat You would take my place\nThat You would bear my cross\nYou laid down Your life\nThat I would be set free\nOh, Jesus, I sing for\nAll that You've done for me\nWorthy is the Lamb who was slain\nWorthy is the King who conquered the grave\nWorthy is the Lamb who was slain\nWorthy is the King who conquered the grave\nWorthy is the Lamb who was slain\nWorthy is the King who conquered the grave\nWorthy is the Lamb who was slain\nWorthy, worthy, worthy\nThis is amazing grace\nThis is unfailing love\nThat You would take my place\nThat You would bear my cross\nYou laid down Your life\nThat I would be set free\nOh, Jesus, I sing for\nAll that You've done for me\nAll that You've done for me\n\"Above All\"\nAbove all powers\nAbove all kings\nAbove all nature\nAnd all created things\nAbove all wisdom\nAnd all the ways of man\nYou were here\nBefore the world began\nAbove all kingdoms\nAbove all thrones\nAbove all wonders\nThe world has ever known\nAbove all wealth\nAnd treasures of the earth\nThere's no way to measure\nWhat You're worth\nCrucified\nLaid behind a stone\nYou lived to die\nRejected and alone\nLike a rose\nTrampled on the ground\nYou took the fall\nAnd thought of me\nAbove all\n(Above all powers)\nAbove all powers\nAbove all kings\nAbove all nature\nAnd all created things\nAbove all wisdom\nAnd all the ways of man\nYou were here\nBefore the world began\nAbove all kingdoms\nAbove all thrones\nAbove all wonders\nThe world has ever known\nAbove all wealth\nAnd treasures of the earth\nThere's no way to measure\nWhat You're worth\nCrucified\nLaid behind a stone\nYou lived to die\nRejected and alone\nLike a rose\nTrampled on the ground\nYou took the fall\nAnd thought of me\nAbove all\nCrucified\nLaid behind a stone\nYou lived to die\nRejected and alone\nLike a rose\nTrampled on the ground\nYou took the fall\nAnd thought of me\nAbove all\nLike a rose\nTrampled on the ground\nYou took the fall\nAnd thought of me\nAbove all\n10,000 Reasons\nChorus\nBless the Lord, O my soul,\nO my soul, worship His holy Name.\nSing like never before, O my soul.\nI’ll worship Your holy Name.\nVerse 1\nThe sun comes up, it’s a new day dawning;\nIt’s time to sing Your song again.\nWhatever may pass and whatever lies before me,\nLet me be singing when the evening comes.\nChorus\nBless the Lord, O my soul,\nO my soul, worship His holy Name.\nSing like never before, O my soul.\nI’ll worship Your holy Name.\nVerse 2\nYou’re rich in love and You’re slow to anger,\nYour Name is great and Your heart is kind;\nFor all Your goodness I will keep on singing,\nTen thousand reasons for my heart to find.\nChorus\nBless the Lord, O my soul,\nO my soul, worship His holy Name.\nSing like never before, O my soul.\nI’ll worship Your holy Name.\nVerse 3\nAnd on that day when my strength is failing,\nThe end draws near and my time has come;\nStill my soul sings Your praise unending,\nTen thousand years and then forevermore.\nChorus\nBless the Lord, O my soul,\nO my soul, worship His holy Name.\nSing like never before, O my soul.\nI’ll worship Your holy Name.\nBless the Lord, O my soul,\nO my soul, worship His holy Name.\nSing like never before, O my soul.\nI’ll worship Your holy Name.\nHosanna (Palm Sunday Song, ft.Kari Jobe)\nVerse 1\nHumble king\nYou chose the road that led to suffering\nNothing was spared to prove Your love for me\nThe mystery\nYour final breath became eternity\nWhat we had lost forever You redeemed\nChorus\nHosanna, Hosanna\nIn the highest forever\nHosanna, Hosanna\nHallelujah forever\nVerse 2\nTriumphant king\nThe lamb who was slain who rose in majesty\nThere’s never a heart beyond Your victory\nYou are the one that we are welcoming\nYou are the one that we are welcoming, Oh\nBridge\nBlessed is he\nBlessed is he\nWho comes in the name of the Lord\nJoin now and sing\nJesus is king\nHe reigns forevermore\nDuplicate / overlap review — do not delete automatically\nThese are possible overlaps identified from song titles or recognizable lyric openings across the supplied sources. Confirm whether the versions are identical before merging:\nहरियो खर्कमा — appears in the Praise Songs title list in the DOCX and as a song in the PDF hymns section (PDF page 25; printed song no. 252).\nनजीक - नजीक येशूको — appears in the DOCX Worship Songs title list and in the PDF (PDF page 24; printed song no. 238).\nआँखैमा राख्छु मेरो येशू — appears in the DOCX Praise Songs list and within the DOCX content; verify against any similarly titled song in the PDF before treating as a duplicate.\nअहो कति रमाइलो — appears in the PDF hymns section in more than one scan/page (PDF pages 33 and 48); these may be a repeated print/source version, not necessarily two different songs.\nPublishing checklist\nCheck PDF OCR text against the original scanned pages, especially Nepali conjuncts, मात्रा, and ताल notation.\nConfirm duplicate matches before removing or merging any song.\nKeep original song numbers as source references; assign website IDs separately.\nAdd chords only where they are present in the source; do not infer missing chords or scales.\nFor website display, split each song into title, metadata, chorus/refrain, and numbered verses after human proofreading.",
+      "review_status": "Needs song-by-song splitting",
+      "notes": "Kept intact because the title/lyric boundaries need a separate manual review."
+    }
+  ],
+  "manual_review_queue": [
+    {
+      "category": "Praise Songs",
+      "title": "यशु माथी माथी धेरै माथी बढ्नु",
+      "status": "Title index entry could not be safely matched to a lyric start."
+    },
+    {
+      "category": "Praise Songs",
+      "title": "विजय भन मण्डली",
+      "status": "Title index entry could not be safely matched to a lyric start."
+    },
+    {
+      "category": "Praise Songs",
+      "title": "येशूको छातीमा ढुकढुकिने",
+      "status": "Title index entry could not be safely matched to a lyric start."
+    },
+    {
+      "category": "Praise Songs",
+      "title": "आराधनाको गीत हो",
+      "status": "Title index entry could not be safely matched to a lyric start."
+    },
+    {
+      "category": "Praise Songs",
+      "title": "रमाईलो दिन आजको",
+      "status": "Title index entry could not be safely matched to a lyric start."
+    },
+    {
+      "category": "Praise Songs",
+      "title": "नाच न नाच",
+      "status": "Title index entry could not be safely matched to a lyric start."
+    },
+    {
+      "category": "Praise Songs",
+      "title": "आँखैमा राख्छु मेरो येशू (बाल गित)",
+      "status": "Title index entry could not be safely matched to a lyric start."
+    },
+    {
+      "category": "Worship Songs",
+      "title": "मुकुट पहिर्याऊंछौ थुमा तपाईंलाई",
+      "status": "Title index entry could not be safely matched to a lyric start."
+    },
+    {
+      "category": "Worship Songs",
+      "title": "नजीक - नजीक येशूको",
+      "status": "Title index entry could not be safely matched to a lyric start."
+    },
+    {
+      "category": "Worship Songs",
+      "title": "आराधना येशु",
+      "status": "Title index entry could not be safely matched to a lyric start."
+    },
+    {
+      "category": "Worship Songs",
+      "title": "तपाई यहाँ हुनुहुन्छ",
+      "status": "Title index entry could not be safely matched to a lyric start."
+    }
+  ],
+  "duplicate_review": [
+    "आँखैमा राख्छु मेरो येशू (बाल गित)",
+    "आँखैमा राख्छु मेरो येशू",
+    "आँखैमा राख्छु मेरो येशू",
+    "आँखैमा राख्छु मेरो येशू",
+    "नजीक - नजीक येशूको",
+    "नजीक - नजीक",
+    "हरियो खर्कमा — appears in the Praise Songs title list in the DOCX and as a song in the PDF hymns section (PDF page 25; printed song no. 252).",
+    "नजीक - नजीक येशूको — appears in the DOCX Worship Songs title list and in the PDF (PDF page 24; printed song no. 238).",
+    "आँखैमा राख्छु मेरो येशू — appears in the DOCX Praise Songs list and within the DOCX content; verify against any similarly titled song in the PDF before treating as a duplicate.",
+    "अहो कति रमाइलो — appears in the PDF hymns section in more than one scan/page (PDF pages 33 and 48); these may be a repeated print/source version, not necessarily two different songs."
+  ],
+  "publishing_notes": [
+    "The PDF text layer has spacing and character encoding errors. Compare every lyric against the original page scan.",
+    "A physical page is a working entry, not proof of one complete song. Check continuation across pages and multiple songs on a page.",
+    "DOCX Praise/Worship song boundaries were matched from the title index; proofread every title and boundary.",
+    "Hindi and English collections remain intact pending reliable song-by-song splitting.",
+    "Possible duplicates are retained for comparison and have not been deleted.",
+    "Do not infer missing scales, ताल, chords, or song numbers."
+  ]
+}
