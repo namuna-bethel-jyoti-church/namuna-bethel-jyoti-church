@@ -1,7 +1,7 @@
 {
   "church": "NAMUNA BETHEL JYOTI CHURCH",
   "schema_version": "4.0",
-  "description": "Updated working library with direct page-by-page PDF text extraction and conservatively segmented DOCX Praise/Worship entries.",
+  "description": "Public-facing working library containing Praise Songs and Worship Songs only. The complete Version 4 source database is preserved separately in song-library-archive-v4.json.",
   "categories": [
     "Praise Songs",
     "Worship Songs"
@@ -568,7 +568,6 @@
     "The PDF text layer has spacing and character encoding errors. Compare every lyric against the original page scan.",
     "A physical page is a working entry, not proof of one complete song. Check continuation across pages and multiple songs on a page.",
     "DOCX Praise/Worship song boundaries were matched from the title index; proofread every title and boundary.",
-    "Hindi and English collections remain intact pending reliable song-by-song splitting.",
     "Possible duplicates are retained for comparison and have not been deleted.",
     "Do not infer missing scales, ताल, chords, or song numbers."
   ]
